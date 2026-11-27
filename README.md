@@ -12,6 +12,7 @@
   <source media="(prefers-color-scheme: light)" srcset="./arch-auracue-light.svg">
   <img src="./arch-auracue-dark.svg" alt="AuraCue System Architecture" width="100%">
 </picture>
+
 **Full-Stack Web & Cloud SaaS**
 
 | Project | Overview | Stack |
