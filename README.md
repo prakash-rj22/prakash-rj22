@@ -1,32 +1,23 @@
 ## Hi, I'm Prakash 👋
 
-Freelance Software Developer and **First Class BSc (Hons) Computer Science** graduate building full-stack web applications, backend APIs, and ML-powered tools.
+Freelance Software Developer and First Class BSc (Hons) Computer Science graduate building scalable web platforms, backend APIs, and applied ML tools.
 
-- 🔭 **Currently building:** [AuraCue](https://github.com/prakash-rj22/AURA-cue) and **Lanka LightHouse**
-- 🌱 **Exploring:** Cloud architecture and scalable SaaS systems
-- 🎧 **Off-screen:** Electronic music producer and DJ
+- 🔭 Currently building **[AuraCue](https://github.com/prakash-rj22/AURA-cue)** and **[Lanka LightHouse](https://github.com/prakash-rj22/lanka-lighthouse)**
+- 🎧 Off-screen: Electronic music producer & DJ
 
 ---
 
 ## 💻 Projects
 
-### Featured
-- **[AuraCue](https://github.com/prakash-rj22/AURA-cue)** — Live DJ track request and recommendation desktop app with Pioneer Rekordbox telemetry and a Random Forest recommender.  
-  `Python` `scikit-learn` `SQLite` `WebSockets` `Telegram Bot API`
-- **Lanka LightHouse** — Hospitality competitor rate-tracking and business intelligence platform built for the hotel industry.  
-  `Java` `Spring Boot` `Next.js` `PostgreSQL` `Redis` `Docker`
-- **JayasahanSuper POS** — Full-stack retail point-of-sale web application featuring role-based access control, digital receipts, and automated E2E test suites.  
-  `React` `Firebase` `Playwright` `Vitest`
-
-### Academic & Other Builds
-- **The Cyber Gatekeeper** — 2D logic and maze puzzle game integrating an external image API.  
-  `Java` `REST API`
-- **Full-Stack E-Commerce Platform** — Web storefront with product catalog management, shopping cart, and order processing.  
-  `JavaScript` `HTML/CSS` `SQL`
-- **HND POS & Android Applications** — Desktop retail management system and native Android mobile apps built for coursework.  
-  `Java` `Android` `SQLite`
-- **EXE 2025 Game Prototype** — Competitive 3D game prototype and game design documentation.  
-  `Unity 3D` `C#`
+| Project | Overview | Stack |
+| :--- | :--- | :--- |
+| **[AuraCue](https://github.com/prakash-rj22/AURA-cue)** | Real-time DJ track recommendation desktop app with Rekordbox telemetry | `Python` `scikit-learn` `SQLite` |
+| **[Lanka LightHouse](https://github.com/prakash-rj22/lanka-lighthouse)** | Hospitality competitor rate-tracking and BI analytics platform | `Spring Boot` `Next.js` `PostgreSQL` `Redis` |
+| **[JayasahanSuper POS](https://github.com/prakash-rj22/jayasahansuper-pos)** | Retail point-of-sale web app with RBAC and automated E2E tests | `React` `Firebase` `Playwright` `Vitest` |
+| **[The Cyber Gatekeeper](https://github.com/prakash-rj22/the-cyber-gatekeeper)** | 2D logic and maze puzzle game with external image API integration | `Java` `REST API` |
+| **[E-Commerce Platform](https://github.com/prakash-rj22/ecommerce-platform)** | Full-stack web storefront with cart, catalog, and order processing | `JavaScript` `HTML/CSS` `SQL` |
+| **[HND POS & Android Suite](https://github.com/prakash-rj22/hnd-pos-android)** | Desktop retail management system and native Android mobile apps | `Java` `Android` `SQLite` |
+| **[EXE 2025 Prototype](https://github.com/prakash-rj22/exe-2025-game)** | 3D competitive game prototype and system design documentation | `Unity 3D` `C#` |
 
 ---
 
@@ -49,9 +40,7 @@ Freelance Software Developer and **First Class BSc (Hons) Computer Science** gra
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-%232EAD33.svg?style=for-the-badge&logo=playwright&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B)
-![Selenium](https://img.shields.io/badge/Selenium-%43B02A.svg?style=for-the-badge&logo=selenium&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
 ---
 
@@ -61,8 +50,4 @@ Freelance Software Developer and **First Class BSc (Hons) Computer Science** gra
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prakashraj2044@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/prakash-rj922)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://facebook.com/prakashraj)
-[![Mastodon](https://img.shields.io/badge/Mastodon-%232B90D9?style=for-the-badge&logo=mastodon&logoColor=white)](https://mastodon.social/@Prakash)
-
----
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+[![Mastodon](https://img.shields.io/badge/Mastodon-%232B90D9.svg?style=for-the-badge&logo=mastodon&logoColor=white)](https://mastodon.social/@Prakash)
