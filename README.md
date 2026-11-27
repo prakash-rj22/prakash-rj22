@@ -1,6 +1,26 @@
 # 💫 About Me:
 ### Hi, I'm Prakash 👋<br><br>CS graduate building full-stack web apps, backend APIs, and ML-powered tools.<br>- 🔭 Currently building **AuraCue** and **Lanka LightHouse**<br>- 🌱 Exploring cloud architecture and scalable SaaS systems<br>- 🎧 Off-screen: Music producer and DJ
 
+## 💻 Projects
+
+### Featured
+- **[AuraCue](https://github.com/prakash-rj22/AURA-cue)** — Live DJ track request and recommendation desktop app with Pioneer Rekordbox telemetry and a Random Forest recommender.  
+  `Python` `scikit-learn` `SQLite` `WebSockets` `Telegram Bot API`
+- **Lanka LightHouse** — Hospitality competitor rate-tracking and business intelligence platform built for the hotel industry.  
+  `Java` `Spring Boot` `Next.js` `PostgreSQL` `Redis` `Docker`
+- **JayasahanSuper POS** — Full-stack retail point-of-sale web application featuring role-based access control, digital receipts, and automated E2E test suites.  
+  `React` `Firebase` `Playwright` `Vitest`
+
+### Academic & Other Builds
+- **The Cyber Gatekeeper** — 2D logic and maze puzzle game integrating an external image API.  
+  `Java` `REST API`
+- **Full-Stack E-Commerce Platform** — Web storefront with product catalog management, shopping cart, and order processing.  
+  `JavaScript` `HTML/CSS` `SQL`
+- **HND POS & Android Applications** — Desktop retail management system and native Android mobile apps built for coursework.  
+  `Java` `Android` `SQLite`
+- **EXE 2025 Game Prototype** — Competitive 3D game prototype and game design documentation.  
+  `Unity 3D` `C#`
+
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/prakashraj) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/prakash-rj922) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/prakash-raj-b7a684392) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Prakash) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:prakashraj2044@gmail.com) 
