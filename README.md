@@ -1,9 +1,8 @@
-### Hi, I'm Prakash 👋
-
-Freelance Software Developer and First Class BSc (Hons) Computer Science graduate building scalable web platforms, backend APIs, and applied ML tools.
-
-- 🔭 Currently building **[AuraCue](https://github.com/prakash-rj22/AURA-cue)** and **[Lanka LightHouse](https://github.com/prakash-rj22/lanka-lighthouse)**
-- 🎧 Off-screen: Electronic music producer & DJ
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" alt="Prakash - Freelance Software Developer, Full-Stack and Applied ML Engineer" width="100%">
+</picture>
 
 ---
 
