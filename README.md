@@ -9,15 +9,25 @@ Freelance Software Developer and First Class BSc (Hons) Computer Science graduat
 
 ## 💻 Projects
 
+### Full-Stack Web & Cloud SaaS
 | Project | Overview | Stack |
 | :--- | :--- | :--- |
-| **[AuraCue](https://github.com/prakash-rj22/AURA-cue)** | Real-time DJ track recommendation desktop app with Rekordbox telemetry | `Python` `scikit-learn` `SQLite` |
-| **[Lanka LightHouse](https://github.com/prakash-rj22/lanka-lighthouse)** | Hospitality competitor rate-tracking and BI analytics platform | `Spring Boot` `Next.js` `PostgreSQL` `Redis` |
-| **[JayasahanSuper POS](https://github.com/prakash-rj22/jayasahansuper-pos)** | Retail point-of-sale web app with RBAC and automated E2E tests | `React` `Firebase` `Playwright` `Vitest` |
-| **[The Cyber Gatekeeper](https://github.com/prakash-rj22/the-cyber-gatekeeper)** | 2D logic and maze puzzle game with external image API integration | `Java` `REST API` |
-| **[E-Commerce Platform](https://github.com/prakash-rj22/ecommerce-platform)** | Full-stack web storefront with cart, catalog, and order processing | `JavaScript` `HTML/CSS` `SQL` |
-| **[HND POS & Android Suite](https://github.com/prakash-rj22/hnd-pos-android)** | Desktop retail management system and native Android mobile apps | `Java` `Android` `SQLite` |
-| **[EXE 2025 Prototype](https://github.com/prakash-rj22/exe-2025-game)** | 3D competitive game prototype and system design documentation | `Unity 3D` `C#` |
+| **[Lanka LightHouse](https://github.com/prakash-rj22/lanka-lighthouse)** | Hospitality competitor rate-tracking and BI analytics platform | `Spring Boot` `Next.js` `PostgreSQL` `Redis` `Docker` |
+| **[JayasahanSuper Smart POS](https://github.com/prakash-rj22/jayasahansuper-pos)** | Offline-resilient retail POS with RBAC and predictive low-stock alerts | `Next.js` `React` `Firebase` `Playwright` `Vitest` |
+| **[Jayasahan E-Commerce Platform](https://github.com/prakash-rj22/ecommerce-platform)** | Full-stack storefront with catalog, cart, order, and supplier management | `React` `Next.js` `Node.js` `Firebase` |
+
+### AI, Machine Learning & Desktop Systems
+| Project | Overview | Stack |
+| :--- | :--- | :--- |
+| **[AuraCue](https://github.com/prakash-rj22/AURA-cue)** | Real-time DJ track recommendation desktop app with Rekordbox telemetry | `Python` `scikit-learn` `SQLite` `WebSockets` |
+| **[Java POS & Inventory System](https://github.com/prakash-rj22/java-inventory-pos)** | Desktop retail POS and inventory management system with sales reporting | `Java` `SQLite` |
+
+### Mobile & Game Development
+| Project | Overview | Stack |
+| :--- | :--- | :--- |
+| **[Android Data Storage App](https://github.com/prakash-rj22/android-java-app)** | Native Android mobile application featuring local data storage and retrieval | `Java` `Android` `SQLite` |
+| **[The Cyber Gatekeeper](https://github.com/prakash-rj22/the-cyber-gatekeeper)** | 2D logic and maze puzzle game integrating an external image API | `Java` `REST API` |
+| **[EXE 2025 Game Prototype](https://github.com/prakash-rj22/exe-2025-game)** | Competitive 3D game prototype and system design documentation | `Unity 3D` `C#` |
 
 ---
 
