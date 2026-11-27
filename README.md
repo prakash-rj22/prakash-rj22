@@ -85,3 +85,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=Instagram&logoColor=white)](https://instagram.com/prakash-rj922)
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat-square&logo=Facebook&logoColor=white)](https://facebook.com/prakashraj)
 [![Mastodon](https://img.shields.io/badge/Mastodon-%232B90D9.svg?style=flat-square&logo=mastodon&logoColor=white)](https://mastodon.social/@Prakash)
+
+<br>
+
+<img src="./footer-nature.svg" alt="Growing Plant Animation and Nature Quote" width="100%">
