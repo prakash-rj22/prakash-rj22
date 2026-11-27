@@ -1,425 +1,626 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="430" viewBox="0 0 1180 430" role="img" aria-label="Prakash - Terminal Project Showcase">
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="450" viewBox="0 0 1180 450" role="img" aria-label="Prakash - Side-Scrolling Project Showcase">
   <defs>
-    <pattern id="pScan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="0" x2="4" y2="0" stroke="#00FF41" stroke-opacity="0.045" stroke-width="1" />
-    </pattern>
+    
+    <linearGradient id="bgSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#030604" />
+      <stop offset="68%" stop-color="#060E08" />
+      <stop offset="100%" stop-color="#0A190D" />
+    </linearGradient>
 
-    <linearGradient id="greenLaser" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00FF41" stop-opacity="0" />
-      <stop offset="45%" stop-color="#00FF41" stop-opacity="0.75" />
-      <stop offset="50%" stop-color="#D1FAE5" stop-opacity="1" />
-      <stop offset="55%" stop-color="#00FF41" stop-opacity="0.75" />
+    <radialGradient id="ambientGlow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.09" />
+      <stop offset="60%" stop-color="#15803D" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#030604" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B170D" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#060D07" stop-opacity="0.76" />
+    </linearGradient>
+
+    <linearGradient id="lampCone" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00FF41" stop-opacity="0.22" />
       <stop offset="100%" stop-color="#00FF41" stop-opacity="0" />
     </linearGradient>
 
-    <clipPath id="pOuter">
-      <rect x="1" y="1" width="1178" height="428" rx="6" />
-    </clipPath>
+    <linearGradient id="sidewalkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1F10" />
+      <stop offset="100%" stop-color="#040805" />
+    </linearGradient>
 
-    <clipPath id="pStage">
-      <rect x="14" y="42" width="1152" height="328" />
+    <radialGradient id="vignette" cx="50%" cy="50%" r="72%">
+      <stop offset="54%" stop-color="#030604" stop-opacity="0" />
+      <stop offset="87%" stop-color="#030604" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#030604" stop-opacity="0.88" />
+    </radialGradient>
+
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#00FF41" stroke-opacity="0.03" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="1180" height="450" rx="10" />
     </clipPath>
 
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
     </style>
   </defs>
 
-  <g clip-path="url(#pOuter)">
+  <g clip-path="url(#frameClip)">
     
-    <rect x="1" y="1" width="1178" height="428" fill="#060A06" />
-    <rect x="1" y="1" width="1178" height="428" fill="url(#pScan)" />
+    <rect x="0" y="0" width="1180" height="450" fill="url(#bgSky)" />
+    <rect x="0" y="0" width="1180" height="450" fill="url(#ambientGlow)" />
 
     
-    <rect x="1" y="1" width="1178" height="36" fill="#0B140C" />
-    <line x1="1" y1="37" x2="1179" y2="37" stroke="#1A3A1E" stroke-width="1" />
+    
+    
+    <g id="farParallax" fill="#0A170C" stroke="#133318" stroke-opacity="0.45" stroke-width="1">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 0;-295 0;-295 0;-590 0;-590 0;-885 0;-885 0;-1180 0" keyTimes="0;0.155;0.250;0.405;0.500;0.655;0.750;0.905;1" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.22 1;0 0 1 1;0.42 0 0.22 1;0 0 1 1;0.42 0 0.22 1;0 0 1 1;0.42 0 0.22 1" dur="28s" repeatCount="indefinite" />
 
-    <g transform="translate(22, 19)">
-      <circle cx="0" cy="0" r="7" fill="none" stroke="#00FF41" stroke-opacity="0.55" stroke-width="1.2" stroke-dasharray="3 2">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite" />
-      </circle>
-      <circle cx="0" cy="0" r="2.2" fill="#00FF41" />
+      
+      <rect x="40" y="290" width="70" height="120" /><rect x="130" y="250" width="54" height="160" />
+      <rect x="200" y="310" width="90" height="100" /><rect x="330" y="270" width="60" height="140" />
+      <rect x="420" y="240" width="48" height="170" /><rect x="510" y="300" width="84" height="110" />
+      <rect x="640" y="260" width="56" height="150" /><rect x="740" y="285" width="76" height="125" />
+      <rect x="860" y="245" width="52" height="165" /><rect x="960" y="295" width="80" height="115" />
+      <rect x="1080" y="265" width="64" height="145" />
+
+      
+      <rect x="1220" y="290" width="70" height="120" /><rect x="1310" y="250" width="54" height="160" />
+      <rect x="1380" y="310" width="90" height="100" /><rect x="1510" y="270" width="60" height="140" />
+      <rect x="1600" y="240" width="48" height="170" /><rect x="1690" y="300" width="84" height="110" />
+      <rect x="1820" y="260" width="56" height="150" /><rect x="1920" y="285" width="76" height="125" />
+      <rect x="2040" y="245" width="52" height="165" /><rect x="2140" y="295" width="80" height="115" />
+      <rect x="2260" y="265" width="64" height="145" />
     </g>
 
-    <text x="38" y="23" class="mono" font-size="11.5" font-weight="700" fill="#00FF41">./projects --watch</text>
-    <text x="200" y="23" class="mono" font-size="11" fill="#3D7A47">~/prakash-rj22/builds</text>
-
     
-    <g class="mono" font-size="11" font-weight="700" fill="#86EFAC" text-anchor="end">
-      <text x="1062" y="23" opacity="1">[ 01 / 04 ]
-        <animate attributeName="opacity" values="1;1;0;0;0" keyTimes="0;0.249;0.25;0.99;1" dur="24s" repeatCount="indefinite" />
-      </text>
-      <text x="1062" y="23" opacity="0">[ 02 / 04 ]
-        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.249;0.25;0.499;0.5;1" dur="24s" repeatCount="indefinite" />
-      </text>
-      <text x="1062" y="23" opacity="0">[ 03 / 04 ]
-        <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.499;0.5;0.749;0.75;1" dur="24s" repeatCount="indefinite" />
-      </text>
-      <text x="1062" y="23" opacity="0">[ 04 / 04 ]
-        <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.749;0.75;1" dur="24s" repeatCount="indefinite" />
-      </text>
-    </g>
-
-    <circle cx="1090" cy="19" r="3.5" fill="#00FF41">
-      <animate attributeName="opacity" values="1;0.15;1" dur="1s" repeatCount="indefinite" />
-    </circle>
-    <text x="1100" y="23" class="mono" font-size="11" font-weight="700" fill="#00FF41">ACTIVE</text>
-
     
-    <g clip-path="url(#pStage)">
+    
+    
+    <g id="streetWorld">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 0;-1180 0;-1180 0;-2360 0;-2360 0;-3540 0;-3540 0;-4720 0" keyTimes="0;0.155;0.250;0.405;0.500;0.655;0.750;0.905;1" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.22 1;0 0 1 1;0.42 0 0.22 1;0 0 1 1;0.42 0 0.22 1;0 0 1 1;0.42 0 0.22 1" dur="28s" repeatCount="indefinite" />
 
       
-      
-      
-      <g opacity="0">
-        <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.025;0.235;0.25;1" dur="24s" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" type="translate" values="30 0;0 0;0 0;-30 0;-30 0" keyTimes="0;0.025;0.235;0.25;1" dur="24s" repeatCount="indefinite" />
+      <rect x="-100" y="408" width="6100" height="46" fill="url(#sidewalkGrad)" />
+      <line x1="-100" y1="408" x2="6000" y2="408" stroke="#22C55E" stroke-opacity="0.65" stroke-width="1.6" />
+      <line x1="-100" y1="422" x2="6000" y2="422" stroke="#166534" stroke-opacity="0.55" stroke-width="1.4" stroke-dasharray="28 32" />
 
-        <text x="28" y="72" class="mono" font-size="11" fill="#00FF41">[PUBLIC]  AI // REAL-TIME AUDIO TELEMETRY</text>
-        <text x="28" y="108" class="mono" font-size="26" font-weight="700" fill="#D1FAE5">AuraCue</text>
-        <text x="158" y="106" class="mono" font-size="13" fill="#4ADE80">— ML Live DJ Track Recommendation Engine</text>
-        <text x="28" y="132" class="mono" font-size="11" fill="#3D7A47">github.com/prakash-rj22/AURA-cue  |  Python · scikit-learn · SQLite · WebSockets · Telegram</text>
+      
+      <g>
+        
+        <polygon points="1164,230 1176,230 1220,408 1120,408" fill="url(#lampCone)" />
+        <line x1="1170" y1="226" x2="1170" y2="408" stroke="#1E4D24" stroke-width="2.5" />
+        <rect x="1158" y="224" width="24" height="4" rx="2" fill="#00FF41" />
 
         
-        <rect x="870" y="54" width="282" height="86" fill="#0B140C" stroke="#1E4D24" />
-        <text x="884" y="72" class="mono" font-size="10" fill="#00FF41">DECK_SYNC // 128.0 BPM</text>
-        <text x="1138" y="72" text-anchor="end" class="mono" font-size="10" fill="#86EFAC">KEY: 8A</text>
-        <g transform="translate(884, 82)">
-          <rect x="0" y="18" width="12" height="30" fill="#16A34A"><animate attributeName="height" values="12;44;18;36;12" dur="0.85s" repeatCount="indefinite" /><animate attributeName="y" values="36;4;30;12;36" dur="0.85s" repeatCount="indefinite" /></rect>
-          <rect x="19" y="10" width="12" height="38" fill="#22C55E"><animate attributeName="height" values="34;10;46;20;34" dur="0.72s" repeatCount="indefinite" /><animate attributeName="y" values="14;38;2;28;14" dur="0.72s" repeatCount="indefinite" /></rect>
-          <rect x="38" y="16" width="12" height="32" fill="#00FF41"><animate attributeName="height" values="18;46;14;40;18" dur="0.95s" repeatCount="indefinite" /><animate attributeName="y" values="30;2;34;8;30" dur="0.95s" repeatCount="indefinite" /></rect>
-          <rect x="57" y="8" width="12" height="40" fill="#22C55E"><animate attributeName="height" values="42;16;36;10;42" dur="0.8s" repeatCount="indefinite" /><animate attributeName="y" values="6;32;12;38;6" dur="0.8s" repeatCount="indefinite" /></rect>
-          <rect x="76" y="22" width="12" height="26" fill="#16A34A"><animate attributeName="height" values="12;40;26;46;12" dur="0.68s" repeatCount="indefinite" /><animate attributeName="y" values="36;8;22;2;36" dur="0.68s" repeatCount="indefinite" /></rect>
-          <rect x="95" y="12" width="12" height="36" fill="#00FF41"><animate attributeName="height" values="30;48;12;34;30" dur="0.9s" repeatCount="indefinite" /><animate attributeName="y" values="18;0;36;14;18" dur="0.9s" repeatCount="indefinite" /></rect>
-          <rect x="114" y="18" width="12" height="30" fill="#22C55E"><animate attributeName="height" values="22;10;44;18;22" dur="0.76s" repeatCount="indefinite" /><animate attributeName="y" values="26;38;4;30;26" dur="0.76s" repeatCount="indefinite" /></rect>
-          <rect x="133" y="10" width="12" height="38" fill="#00FF41"><animate attributeName="height" values="38;14;32;46;38" dur="1.05s" repeatCount="indefinite" /><animate attributeName="y" values="10;34;16;2;10" dur="1.05s" repeatCount="indefinite" /></rect>
-          <rect x="152" y="20" width="12" height="28" fill="#16A34A"><animate attributeName="height" values="14;42;20;34;14" dur="0.64s" repeatCount="indefinite" /><animate attributeName="y" values="34;6;28;14;34" dur="0.64s" repeatCount="indefinite" /></rect>
-          <rect x="171" y="14" width="12" height="34" fill="#22C55E"><animate attributeName="height" values="32;10;46;16;32" dur="0.84s" repeatCount="indefinite" /><animate attributeName="y" values="16;38;2;32;16" dur="0.84s" repeatCount="indefinite" /></rect>
-          <rect x="190" y="24" width="12" height="24" fill="#00FF41"><animate attributeName="height" values="16;38;12;42;16" dur="0.74s" repeatCount="indefinite" /><animate attributeName="y" values="32;10;36;6;32" dur="0.74s" repeatCount="indefinite" /></rect>
-          <rect x="209" y="12" width="12" height="36" fill="#22C55E"><animate attributeName="height" values="40;18;34;10;40" dur="0.88s" repeatCount="indefinite" /><animate attributeName="y" values="8;30;14;38;8" dur="0.88s" repeatCount="indefinite" /></rect>
-          <rect x="228" y="20" width="12" height="28" fill="#16A34A"><animate attributeName="height" values="20;44;16;36;20" dur="0.78s" repeatCount="indefinite" /><animate attributeName="y" values="28;4;32;12;28" dur="0.78s" repeatCount="indefinite" /></rect>
-        </g>
+        <polygon points="2344,230 2356,230 2400,408 2300,408" fill="url(#lampCone)" />
+        <line x1="2350" y1="226" x2="2350" y2="408" stroke="#1E4D24" stroke-width="2.5" />
+        <rect x="2338" y="224" width="24" height="4" rx="2" fill="#00FF41" />
 
         
-        <rect x="28" y="160" width="248" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="44" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">01 // TELEMETRY INGEST</text>
-        <text x="44" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">Rekordbox &amp; Bot</text>
-        <text x="44" y="244" class="mono" font-size="11.5" fill="#4E8A57">Live deck BPM/Key sync</text>
-        <text x="44" y="262" class="mono" font-size="11.5" fill="#4E8A57">+ crowd Telegram queue</text>
-        <rect x="44" y="310" width="216" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="152" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">WS v6.7.0 · Telegram API</text>
+        <polygon points="3524,230 3536,230 3580,408 3480,408" fill="url(#lampCone)" />
+        <line x1="3530" y1="226" x2="3530" y2="408" stroke="#1E4D24" stroke-width="2.5" />
+        <rect x="3518" y="224" width="24" height="4" rx="2" fill="#00FF41" />
 
-        <line x1="280" y1="255" x2="312" y2="255" stroke="#166534" stroke-width="2" />
-        <line x1="280" y1="255" x2="312" y2="255" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
-          <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
-        </line>
-        <polygon points="318,255 310,250 310,260" fill="#00FF41" />
-        <circle cx="280" cy="255" r="3.5" fill="#D1FAE5"><animate attributeName="cx" values="280;314" dur="0.85s" repeatCount="indefinite" /></circle>
-
-        <rect x="320" y="160" width="248" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="336" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">02 // FEATURE STORE</text>
-        <text x="336" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">SQLite Crate DB</text>
-        <text x="336" y="244" class="mono" font-size="11.5" fill="#4E8A57">Harmonic key index &amp;</text>
-        <text x="336" y="262" class="mono" font-size="11.5" fill="#4E8A57">fast crate metadata</text>
-        <rect x="336" y="310" width="216" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="444" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">auracue_crate.db</text>
-
-        <line x1="572" y1="255" x2="604" y2="255" stroke="#166534" stroke-width="2" />
-        <line x1="572" y1="255" x2="604" y2="255" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
-          <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
-        </line>
-        <polygon points="610,255 602,250 602,260" fill="#00FF41" />
-        <circle cx="572" cy="255" r="3.5" fill="#D1FAE5"><animate attributeName="cx" values="572;606" dur="0.85s" begin="0.28s" repeatCount="indefinite" /></circle>
-
-        <rect x="612" y="160" width="248" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="628" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">03 // ML INFERENCE</text>
-        <text x="628" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">Random Forest</text>
-        <text x="628" y="244" class="mono" font-size="11.5" fill="#4E8A57">500-tree classifier on</text>
-        <text x="628" y="262" class="mono" font-size="11.5" fill="#4E8A57">1,510 DJ set transitions</text>
-        <rect x="628" y="310" width="216" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="736" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">scikit-learn · joblib</text>
-
-        <line x1="864" y1="255" x2="896" y2="255" stroke="#166534" stroke-width="2" />
-        <line x1="864" y1="255" x2="896" y2="255" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
-          <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
-        </line>
-        <polygon points="902,255 894,250 894,260" fill="#00FF41" />
-        <circle cx="864" cy="255" r="3.5" fill="#D1FAE5"><animate attributeName="cx" values="864;898" dur="0.85s" begin="0.56s" repeatCount="indefinite" /></circle>
-
-        <rect x="904" y="160" width="248" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="920" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">04 // DESKTOP HUD</text>
-        <text x="920" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">Live DJ Overlay</text>
-        <text x="920" y="244" class="mono" font-size="11.5" fill="#4E8A57">Standalone .exe live</text>
-        <text x="920" y="262" class="mono" font-size="11.5" fill="#4E8A57">ranked track cue UI</text>
-        <rect x="920" y="310" width="216" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="1028" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">CustomTkinter · .exe</text>
+        
+        <polygon points="4704,230 4716,230 4760,408 4660,408" fill="url(#lampCone)" />
+        <line x1="4710" y1="226" x2="4710" y2="408" stroke="#1E4D24" stroke-width="2.5" />
+        <rect x="4698" y="224" width="24" height="4" rx="2" fill="#00FF41" />
       </g>
 
       
       
       
-      <g opacity="0">
-        <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.249;0.25;0.275;0.485;0.5;1" dur="24s" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" type="translate" values="30 0;30 0;0 0;0 0;-30 0;-30 0" keyTimes="0;0.25;0.275;0.485;0.5;1" dur="24s" repeatCount="indefinite" />
-
-        <text x="28" y="72" class="mono" font-size="11" fill="#00FF41">[CLIENT]  FULL-STACK RETAIL // QA AUTOMATION</text>
-        <text x="28" y="108" class="mono" font-size="26" font-weight="700" fill="#D1FAE5">JayasahanSuper POS</text>
-        <text x="330" y="106" class="mono" font-size="13" fill="#4ADE80">— Offline-Resilient Smart Retail &amp; RBAC</text>
-        <text x="28" y="132" class="mono" font-size="11" fill="#3D7A47">Next.js · React · Firebase Auth · RBAC · Digital Receipts · Playwright E2E · Vitest</text>
+      <g transform="translate(0, 0)">
+        
+        <line x1="150" y1="322" x2="150" y2="408" stroke="#16421D" stroke-width="3" />
+        <line x1="1030" y1="322" x2="1030" y2="408" stroke="#16421D" stroke-width="3" />
+        <line x1="40" y1="322" x2="1140" y2="322" stroke="#1E4D24" stroke-width="1.2" />
+        <text x="48" y="438" class="mono" font-size="10.5" fill="#4ADE80">ST // 01 · AURACUE</text>
 
         
-        <rect x="870" y="54" width="282" height="86" fill="#0B140C" stroke="#1E4D24" />
-        <text x="884" y="72" class="mono" font-size="10" fill="#00FF41">OFFLINE_SYNC // READY</text>
-        <text x="1138" y="72" text-anchor="end" class="mono" font-size="10" fill="#86EFAC">QA: PASS</text>
-        <polyline points="884,110 920,110 932,100 944,122 958,84 972,126 986,110 1028,110 1040,98 1052,120 1066,88 1080,124 1094,110 1138,110" fill="none" stroke="#166534" stroke-width="2" />
-        <polyline points="884,110 920,110 932,100 944,122 958,84 972,126 986,110 1028,110 1040,98 1052,120 1066,88 1080,124 1094,110 1138,110" fill="none" stroke="#00FF41" stroke-width="2.5" stroke-dasharray="320" stroke-dashoffset="320">
+        <rect x="40" y="28" width="30" height="2.5" rx="1" fill="#00FF41" />
+        <text x="80" y="33" class="mono" font-size="10.5" letter-spacing="1.6" fill="#4ADE80">AI · REAL-TIME AUDIO TELEMETRY</text>
+        <text x="40" y="74" class="sans" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#E6FFEE">AuraCue</text>
+        <text x="188" y="72" class="mono" font-size="13" fill="#86EFAC">— Live DJ Track Recommendation Engine</text>
+        <text x="40" y="97" class="mono" font-size="11" fill="#4E8A57">Python 3.12 · scikit-learn · SQLite · Rekordbox WebSockets · Telegram Bot</text>
+
+        
+        <rect x="862" y="26" width="278" height="78" rx="8" fill="url(#cardBg)" stroke="#16421D" />
+        <text x="878" y="44" class="mono" font-size="10" fill="#00FF41">128.0 BPM</text>
+        <text x="1124" y="44" text-anchor="end" class="mono" font-size="10" fill="#86EFAC">KEY 8A</text>
+        <g transform="translate(878, 52)">
+          <rect x="0" y="16" width="12" height="26" rx="1.5" fill="#16A34A"><animate attributeName="height" values="10;38;16;30;10" dur="0.85s" repeatCount="indefinite" /><animate attributeName="y" values="32;4;26;12;32" dur="0.85s" repeatCount="indefinite" /></rect>
+          <rect x="19" y="8" width="12" height="34" rx="1.5" fill="#22C55E"><animate attributeName="height" values="28;10;40;16;28" dur="0.72s" repeatCount="indefinite" /><animate attributeName="y" values="14;32;2;26;14" dur="0.72s" repeatCount="indefinite" /></rect>
+          <rect x="38" y="14" width="12" height="28" rx="1.5" fill="#00FF41"><animate attributeName="height" values="14;40;12;34;14" dur="0.95s" repeatCount="indefinite" /><animate attributeName="y" values="28;2;30;8;28" dur="0.95s" repeatCount="indefinite" /></rect>
+          <rect x="57" y="6" width="12" height="36" rx="1.5" fill="#22C55E"><animate attributeName="height" values="36;12;30;10;36" dur="0.8s" repeatCount="indefinite" /><animate attributeName="y" values="6;30;12;32;6" dur="0.8s" repeatCount="indefinite" /></rect>
+          <rect x="76" y="20" width="12" height="22" rx="1.5" fill="#16A34A"><animate attributeName="height" values="10;34;22;40;10" dur="0.68s" repeatCount="indefinite" /><animate attributeName="y" values="32;8;20;2;32" dur="0.68s" repeatCount="indefinite" /></rect>
+          <rect x="95" y="10" width="12" height="32" rx="1.5" fill="#00FF41"><animate attributeName="height" values="26;42;12;30;26" dur="0.9s" repeatCount="indefinite" /><animate attributeName="y" values="16;0;30;12;16" dur="0.9s" repeatCount="indefinite" /></rect>
+          <rect x="114" y="16" width="12" height="26" rx="1.5" fill="#22C55E"><animate attributeName="height" values="18;10;38;14;18" dur="0.76s" repeatCount="indefinite" /><animate attributeName="y" values="24;32;4;28;24" dur="0.76s" repeatCount="indefinite" /></rect>
+          <rect x="133" y="8" width="12" height="34" rx="1.5" fill="#00FF41"><animate attributeName="height" values="32;12;28;40;32" dur="1.05s" repeatCount="indefinite" /><animate attributeName="y" values="10;30;14;2;10" dur="1.05s" repeatCount="indefinite" /></rect>
+          <rect x="152" y="18" width="12" height="24" rx="1.5" fill="#16A34A"><animate attributeName="height" values="12;36;16;28;12" dur="0.64s" repeatCount="indefinite" /><animate attributeName="y" values="30;6;26;14;30" dur="0.64s" repeatCount="indefinite" /></rect>
+          <rect x="171" y="12" width="12" height="30" rx="1.5" fill="#22C55E"><animate attributeName="height" values="26;10;40;14;26" dur="0.84s" repeatCount="indefinite" /><animate attributeName="y" values="16;32;2;28;16" dur="0.84s" repeatCount="indefinite" /></rect>
+          <rect x="190" y="20" width="12" height="22" rx="1.5" fill="#00FF41"><animate attributeName="height" values="14;32;10;36;14" dur="0.74s" repeatCount="indefinite" /><animate attributeName="y" values="28;10;32;6;28" dur="0.74s" repeatCount="indefinite" /></rect>
+          <rect x="209" y="10" width="12" height="32" rx="1.5" fill="#22C55E"><animate attributeName="height" values="34;14;28;10;34" dur="0.88s" repeatCount="indefinite" /><animate attributeName="y" values="8;28;14;32;8" dur="0.88s" repeatCount="indefinite" /></rect>
+          <rect x="228" y="18" width="12" height="24" rx="1.5" fill="#16A34A"><animate attributeName="height" values="16;38;12;30;16" dur="0.78s" repeatCount="indefinite" /><animate attributeName="y" values="26;4;30;12;26" dur="0.78s" repeatCount="indefinite" /></rect>
+        </g>
+
+        
+        <rect x="40" y="124" width="244" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="58" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">01 · INGEST</text>
+        <text x="58" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Rekordbox &amp; Bot</text>
+        <text x="58" y="204" class="mono" font-size="11.5" fill="#6AA876">Live deck BPM/Key sync</text>
+        <text x="58" y="222" class="mono" font-size="11.5" fill="#6AA876">+ crowd Telegram queue</text>
+        <rect x="58" y="266" width="208" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="162" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">WS v6.7.0 · Telegram API</text>
+
+        <line x1="288" y1="216" x2="320" y2="216" stroke="#166534" stroke-width="2" />
+        <line x1="288" y1="216" x2="320" y2="216" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
+          <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
+        </line>
+        <polygon points="326,216 318,211 318,221" fill="#00FF41" />
+        <circle cx="288" cy="216" r="3.5" fill="#E6FFEE"><animate attributeName="cx" values="288;322" dur="0.85s" repeatCount="indefinite" /></circle>
+
+        <rect x="328" y="124" width="244" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="346" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">02 · FEATURE STORE</text>
+        <text x="346" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">SQLite Crate DB</text>
+        <text x="346" y="204" class="mono" font-size="11.5" fill="#6AA876">Harmonic key index &amp;</text>
+        <text x="346" y="222" class="mono" font-size="11.5" fill="#6AA876">fast local crate lookup</text>
+        <rect x="346" y="266" width="208" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="450" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">auracue_crate.db</text>
+
+        <line x1="576" y1="216" x2="608" y2="216" stroke="#166534" stroke-width="2" />
+        <line x1="576" y1="216" x2="608" y2="216" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
+          <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
+        </line>
+        <polygon points="614,216 606,211 606,221" fill="#00FF41" />
+        <circle cx="576" cy="216" r="3.5" fill="#E6FFEE"><animate attributeName="cx" values="576;610" dur="0.85s" begin="0.28s" repeatCount="indefinite" /></circle>
+
+        <rect x="616" y="124" width="244" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="634" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">03 · ML INFERENCE</text>
+        <text x="634" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Random Forest</text>
+        <text x="634" y="204" class="mono" font-size="11.5" fill="#6AA876">500-tree classifier on</text>
+        <text x="634" y="222" class="mono" font-size="11.5" fill="#6AA876">1,510 set transitions</text>
+        <rect x="634" y="266" width="208" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="738" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">scikit-learn · joblib</text>
+
+        <line x1="864" y1="216" x2="896" y2="216" stroke="#166534" stroke-width="2" />
+        <line x1="864" y1="216" x2="896" y2="216" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
+          <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
+        </line>
+        <polygon points="902,216 894,211 894,221" fill="#00FF41" />
+        <circle cx="864" cy="216" r="3.5" fill="#E6FFEE"><animate attributeName="cx" values="864;898" dur="0.85s" begin="0.56s" repeatCount="indefinite" /></circle>
+
+        <rect x="904" y="124" width="236" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="922" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">04 · DESKTOP HUD</text>
+        <text x="922" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Live DJ Overlay</text>
+        <text x="922" y="204" class="mono" font-size="11.5" fill="#6AA876">Standalone .exe live</text>
+        <text x="922" y="222" class="mono" font-size="11.5" fill="#6AA876">ranked cue interface</text>
+        <rect x="922" y="266" width="200" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="1022" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">CustomTkinter · .exe</text>
+      </g>
+
+      
+      
+      
+      <g transform="translate(1180, 0)">
+        <line x1="150" y1="322" x2="150" y2="408" stroke="#16421D" stroke-width="3" />
+        <line x1="1030" y1="322" x2="1030" y2="408" stroke="#16421D" stroke-width="3" />
+        <line x1="40" y1="322" x2="1140" y2="322" stroke="#1E4D24" stroke-width="1.2" />
+        <text x="48" y="438" class="mono" font-size="10.5" fill="#4ADE80">ST // 02 · JAYASAHANSUPER POS</text>
+
+        <rect x="40" y="28" width="30" height="2.5" rx="1" fill="#00FF41" />
+        <text x="80" y="33" class="mono" font-size="10.5" letter-spacing="1.6" fill="#4ADE80">FULL-STACK RETAIL · QA AUTOMATION</text>
+        <text x="40" y="74" class="sans" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#E6FFEE">JayasahanSuper POS</text>
+        <text x="384" y="72" class="mono" font-size="13" fill="#86EFAC">— Offline-Resilient Smart Retail</text>
+        <text x="40" y="97" class="mono" font-size="11" fill="#4E8A57">Next.js · React · Firebase Auth · RBAC · Digital Receipts · Playwright E2E · Vitest</text>
+
+        
+        <rect x="862" y="26" width="278" height="78" rx="8" fill="url(#cardBg)" stroke="#16421D" />
+        <text x="878" y="44" class="mono" font-size="10" fill="#00FF41">OFFLINE SYNC</text>
+        <text x="1124" y="44" text-anchor="end" class="mono" font-size="10" fill="#86EFAC">QA PASS</text>
+        <polyline points="878,78 914,78 926,68 938,90 952,54 966,94 980,78 1020,78 1032,66 1044,88 1058,58 1072,92 1086,78 1124,78" fill="none" stroke="#166534" stroke-width="2" />
+        <polyline points="878,78 914,78 926,68 938,90 952,54 966,94 980,78 1020,78 1032,66 1044,88 1058,58 1072,92 1086,78 1124,78" fill="none" stroke="#00FF41" stroke-width="2.4" stroke-dasharray="320" stroke-dashoffset="320">
           <animate attributeName="stroke-dashoffset" from="320" to="0" dur="1.7s" repeatCount="indefinite" />
         </polyline>
 
         
-        <rect x="28" y="160" width="248" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="44" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">01 // CASHIER UI</text>
-        <text x="44" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">Smart POS App</text>
-        <text x="44" y="244" class="mono" font-size="11.5" fill="#4E8A57">Fast checkout cart &amp;</text>
-        <text x="44" y="262" class="mono" font-size="11.5" fill="#4E8A57">digital receipts</text>
-        <rect x="44" y="310" width="216" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="152" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Next.js · React</text>
+        <rect x="40" y="124" width="244" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="58" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">01 · CASHIER UI</text>
+        <text x="58" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Smart POS App</text>
+        <text x="58" y="204" class="mono" font-size="11.5" fill="#6AA876">High-speed checkout &amp;</text>
+        <text x="58" y="222" class="mono" font-size="11.5" fill="#6AA876">instant digital receipts</text>
+        <rect x="58" y="266" width="208" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="162" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Next.js · React</text>
 
-        <line x1="280" y1="255" x2="312" y2="255" stroke="#166534" stroke-width="2" />
-        <line x1="280" y1="255" x2="312" y2="255" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
+        <line x1="288" y1="216" x2="320" y2="216" stroke="#166534" stroke-width="2" />
+        <line x1="288" y1="216" x2="320" y2="216" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
           <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
         </line>
-        <polygon points="318,255 310,250 310,260" fill="#00FF41" />
-        <circle cx="280" cy="255" r="3.5" fill="#D1FAE5"><animate attributeName="cx" values="280;314" dur="0.85s" repeatCount="indefinite" /></circle>
+        <polygon points="326,216 318,211 318,221" fill="#00FF41" />
+        <circle cx="288" cy="216" r="3.5" fill="#E6FFEE"><animate attributeName="cx" values="288;322" dur="0.85s" repeatCount="indefinite" /></circle>
 
-        <rect x="320" y="160" width="248" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="336" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">02 // ACCESS CONTROL</text>
-        <text x="336" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">RBAC &amp; Auth</text>
-        <text x="336" y="244" class="mono" font-size="11.5" fill="#4E8A57">Admin, Manager &amp;</text>
-        <text x="336" y="262" class="mono" font-size="11.5" fill="#4E8A57">Cashier role guards</text>
-        <rect x="336" y="310" width="216" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="444" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Firebase Auth</text>
+        <rect x="328" y="124" width="244" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="346" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">02 · ACCESS CONTROL</text>
+        <text x="346" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">RBAC &amp; Auth</text>
+        <text x="346" y="204" class="mono" font-size="11.5" fill="#6AA876">Granular Admin, Manager,</text>
+        <text x="346" y="222" class="mono" font-size="11.5" fill="#6AA876">&amp; Cashier role guards</text>
+        <rect x="346" y="266" width="208" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="450" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Firebase Auth</text>
 
-        <line x1="572" y1="255" x2="604" y2="255" stroke="#166534" stroke-width="2" />
-        <line x1="572" y1="255" x2="604" y2="255" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
+        <line x1="576" y1="216" x2="608" y2="216" stroke="#166534" stroke-width="2" />
+        <line x1="576" y1="216" x2="608" y2="216" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
           <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
         </line>
-        <polygon points="610,255 602,250 602,260" fill="#00FF41" />
-        <circle cx="572" cy="255" r="3.5" fill="#D1FAE5"><animate attributeName="cx" values="572;606" dur="0.85s" begin="0.28s" repeatCount="indefinite" /></circle>
+        <polygon points="614,216 606,211 606,221" fill="#00FF41" />
+        <circle cx="576" cy="216" r="3.5" fill="#E6FFEE"><animate attributeName="cx" values="576;610" dur="0.85s" begin="0.28s" repeatCount="indefinite" /></circle>
 
-        <rect x="612" y="160" width="248" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="628" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">03 // DATA &amp; EXPORT</text>
-        <text x="628" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">Stock &amp; Reports</text>
-        <text x="628" y="244" class="mono" font-size="11.5" fill="#4E8A57">Low-stock alerts &amp;</text>
-        <text x="628" y="262" class="mono" font-size="11.5" fill="#4E8A57">CSV/Excel exports</text>
-        <rect x="628" y="310" width="216" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="736" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Firestore · Offline Sync</text>
+        <rect x="616" y="124" width="244" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="634" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">03 · DATA &amp; EXPORT</text>
+        <text x="634" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Stock &amp; Reports</text>
+        <text x="634" y="204" class="mono" font-size="11.5" fill="#6AA876">Low-stock alerts &amp;</text>
+        <text x="634" y="222" class="mono" font-size="11.5" fill="#6AA876">CSV/Excel sales exports</text>
+        <rect x="634" y="266" width="208" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="738" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Firestore · Offline Sync</text>
 
-        <line x1="864" y1="255" x2="896" y2="255" stroke="#166534" stroke-width="2" />
-        <line x1="864" y1="255" x2="896" y2="255" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
+        <line x1="864" y1="216" x2="896" y2="216" stroke="#166534" stroke-width="2" />
+        <line x1="864" y1="216" x2="896" y2="216" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
           <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
         </line>
-        <polygon points="902,255 894,250 894,260" fill="#00FF41" />
-        <circle cx="864" cy="255" r="3.5" fill="#D1FAE5"><animate attributeName="cx" values="864;898" dur="0.85s" begin="0.56s" repeatCount="indefinite" /></circle>
+        <polygon points="902,216 894,211 894,221" fill="#00FF41" />
+        <circle cx="864" cy="216" r="3.5" fill="#E6FFEE"><animate attributeName="cx" values="864;898" dur="0.85s" begin="0.56s" repeatCount="indefinite" /></circle>
 
-        <rect x="904" y="160" width="248" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="920" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">04 // QUALITY GATE</text>
-        <text x="920" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">QA Automation</text>
-        <text x="920" y="244" class="mono" font-size="11.5" fill="#4E8A57">Automated E2E suites,</text>
-        <text x="920" y="262" class="mono" font-size="11.5" fill="#4E8A57">UAT &amp; Jira tracking</text>
-        <rect x="920" y="310" width="216" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="1028" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Playwright · Vitest</text>
+        <rect x="904" y="124" width="236" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="922" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">04 · QUALITY GATE</text>
+        <text x="922" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">QA Automation</text>
+        <text x="922" y="204" class="mono" font-size="11.5" fill="#6AA876">Automated E2E suites,</text>
+        <text x="922" y="222" class="mono" font-size="11.5" fill="#6AA876">UAT &amp; Jira tracking</text>
+        <rect x="922" y="266" width="200" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="1022" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Playwright · Vitest</text>
       </g>
 
       
       
       
-      <g opacity="0">
-        <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.499;0.5;0.525;0.735;0.75;1" dur="24s" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" type="translate" values="30 0;30 0;0 0;0 0;-30 0;-30 0" keyTimes="0;0.5;0.525;0.735;0.75;1" dur="24s" repeatCount="indefinite" />
+      <g transform="translate(2360, 0)">
+        <line x1="150" y1="322" x2="150" y2="408" stroke="#16421D" stroke-width="3" />
+        <line x1="1030" y1="322" x2="1030" y2="408" stroke="#16421D" stroke-width="3" />
+        <line x1="40" y1="322" x2="1140" y2="322" stroke="#1E4D24" stroke-width="1.2" />
+        <text x="48" y="438" class="mono" font-size="10.5" fill="#4ADE80">ST // 03 · LANKA LIGHTHOUSE</text>
 
-        <text x="28" y="72" class="mono" font-size="11" fill="#00FF41">[PRIVATE]  HOSPITALITY BI // RATE INTELLIGENCE</text>
-        <text x="28" y="108" class="mono" font-size="26" font-weight="700" fill="#D1FAE5">Lanka LightHouse</text>
-        <text x="298" y="106" class="mono" font-size="13" fill="#4ADE80">— Competitor Rate-Tracking Platform</text>
-        <text x="28" y="132" class="mono" font-size="11" fill="#3D7A47">Private SaaS Build  |  Spring Boot 3 · Next.js 15+ · PostgreSQL · Redis · Docker</text>
+        <rect x="40" y="28" width="30" height="2.5" rx="1" fill="#00FF41" />
+        <text x="80" y="33" class="mono" font-size="10.5" letter-spacing="1.6" fill="#4ADE80">HOSPITALITY BI · PRIVATE SAAS</text>
+        <text x="40" y="74" class="sans" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#E6FFEE">Lanka LightHouse</text>
+        <text x="332" y="72" class="mono" font-size="13" fill="#86EFAC">— Competitor Rate-Tracking Platform</text>
+        <text x="40" y="97" class="mono" font-size="11" fill="#4E8A57">Java Spring Boot 3 · Next.js 15+ · PostgreSQL · Redis · Docker Compose</text>
 
         
-        <rect x="870" y="54" width="282" height="86" fill="#0B140C" stroke="#1E4D24" />
-        <text x="884" y="72" class="mono" font-size="10" fill="#00FF41">RATE_PARITY // LIVE</text>
-        <text x="1138" y="72" text-anchor="end" class="mono" font-size="10" fill="#86EFAC">+14.2% ADR</text>
-        <polyline points="884,126 920,116 956,120 992,102 1028,108 1064,92 1100,96 1138,80" fill="none" stroke="#166534" stroke-width="2" />
-        <polyline points="884,126 920,116 956,120 992,102 1028,108 1064,92 1100,96 1138,80" fill="none" stroke="#00FF41" stroke-width="2.5" stroke-dasharray="280" stroke-dashoffset="280">
+        <rect x="862" y="26" width="278" height="78" rx="8" fill="url(#cardBg)" stroke="#16421D" />
+        <text x="878" y="44" class="mono" font-size="10" fill="#00FF41">RATE PARITY</text>
+        <text x="1124" y="44" text-anchor="end" class="mono" font-size="10" fill="#86EFAC">+14.2% ADR</text>
+        <polyline points="878,92 914,82 950,86 986,70 1022,76 1058,62 1094,66 1124,50" fill="none" stroke="#166534" stroke-width="2" />
+        <polyline points="878,92 914,82 950,86 986,70 1022,76 1058,62 1094,66 1124,50" fill="none" stroke="#00FF41" stroke-width="2.4" stroke-dasharray="280" stroke-dashoffset="280">
           <animate attributeName="stroke-dashoffset" from="280" to="0" dur="1.9s" repeatCount="indefinite" />
         </polyline>
-        <circle cx="1138" cy="80" r="3.5" fill="#D1FAE5">
+        <circle cx="1124" cy="50" r="3.5" fill="#E6FFEE">
           <animate attributeName="r" values="2.5;5.5;2.5" dur="1.3s" repeatCount="indefinite" />
         </circle>
 
         
-        <rect x="28" y="160" width="248" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="44" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">01 // DATA INGESTION</text>
-        <text x="44" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">Rate Collectors</text>
-        <text x="44" y="244" class="mono" font-size="11.5" fill="#4E8A57">Scheduled hotel OTA</text>
-        <text x="44" y="262" class="mono" font-size="11.5" fill="#4E8A57">competitor rate feeds</text>
-        <rect x="44" y="310" width="216" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="152" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Parity Collectors</text>
+        <rect x="40" y="124" width="244" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="58" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">01 · INGESTION</text>
+        <text x="58" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Rate Collectors</text>
+        <text x="58" y="204" class="mono" font-size="11.5" fill="#6AA876">Scheduled hotel OTA</text>
+        <text x="58" y="222" class="mono" font-size="11.5" fill="#6AA876">competitor rate feeds</text>
+        <rect x="58" y="266" width="208" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="162" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Parity Pipelines</text>
 
-        <line x1="280" y1="255" x2="312" y2="255" stroke="#166534" stroke-width="2" />
-        <line x1="280" y1="255" x2="312" y2="255" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
+        <line x1="288" y1="216" x2="320" y2="216" stroke="#166534" stroke-width="2" />
+        <line x1="288" y1="216" x2="320" y2="216" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
           <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
         </line>
-        <polygon points="318,255 310,250 310,260" fill="#00FF41" />
-        <circle cx="280" cy="255" r="3.5" fill="#D1FAE5"><animate attributeName="cx" values="280;314" dur="0.85s" repeatCount="indefinite" /></circle>
+        <polygon points="326,216 318,211 318,221" fill="#00FF41" />
+        <circle cx="288" cy="216" r="3.5" fill="#E6FFEE"><animate attributeName="cx" values="288;322" dur="0.85s" repeatCount="indefinite" /></circle>
 
-        <rect x="320" y="160" width="248" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="336" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">02 // CORE BACKEND</text>
-        <text x="336" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">Spring Boot 3</text>
-        <text x="336" y="244" class="mono" font-size="11.5" fill="#4E8A57">REST services &amp; rate</text>
-        <text x="336" y="262" class="mono" font-size="11.5" fill="#4E8A57">parity analytics API</text>
-        <rect x="336" y="310" width="216" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="444" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Java · Docker Compose</text>
+        <rect x="328" y="124" width="244" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="346" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">02 · CORE BACKEND</text>
+        <text x="346" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Spring Boot 3</text>
+        <text x="346" y="204" class="mono" font-size="11.5" fill="#6AA876">REST services &amp; rate</text>
+        <text x="346" y="222" class="mono" font-size="11.5" fill="#6AA876">parity analytics engine</text>
+        <rect x="346" y="266" width="208" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="450" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Java · Docker Compose</text>
 
-        <line x1="572" y1="255" x2="604" y2="255" stroke="#166534" stroke-width="2" />
-        <line x1="572" y1="255" x2="604" y2="255" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
+        <line x1="576" y1="216" x2="608" y2="216" stroke="#166534" stroke-width="2" />
+        <line x1="576" y1="216" x2="608" y2="216" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
           <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
         </line>
-        <polygon points="610,255 602,250 602,260" fill="#00FF41" />
-        <circle cx="572" cy="255" r="3.5" fill="#D1FAE5"><animate attributeName="cx" values="572;606" dur="0.85s" begin="0.28s" repeatCount="indefinite" /></circle>
+        <polygon points="614,216 606,211 606,221" fill="#00FF41" />
+        <circle cx="576" cy="216" r="3.5" fill="#E6FFEE"><animate attributeName="cx" values="576;610" dur="0.85s" begin="0.28s" repeatCount="indefinite" /></circle>
 
-        <rect x="612" y="160" width="248" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="628" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">03 // CACHE &amp; STORE</text>
-        <text x="628" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">Redis &amp; Postgres</text>
-        <text x="628" y="244" class="mono" font-size="11.5" fill="#4E8A57">Hot rate cache + ACID</text>
-        <text x="628" y="262" class="mono" font-size="11.5" fill="#4E8A57">historical rate store</text>
-        <rect x="628" y="310" width="216" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="736" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Redis · PostgreSQL</text>
+        <rect x="616" y="124" width="244" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="634" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">03 · CACHE &amp; STORE</text>
+        <text x="634" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Redis &amp; Postgres</text>
+        <text x="634" y="204" class="mono" font-size="11.5" fill="#6AA876">Hot rate cache + ACID</text>
+        <text x="634" y="222" class="mono" font-size="11.5" fill="#6AA876">historical rate store</text>
+        <rect x="634" y="266" width="208" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="738" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Redis · PostgreSQL</text>
 
-        <line x1="864" y1="255" x2="896" y2="255" stroke="#166534" stroke-width="2" />
-        <line x1="864" y1="255" x2="896" y2="255" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
+        <line x1="864" y1="216" x2="896" y2="216" stroke="#166534" stroke-width="2" />
+        <line x1="864" y1="216" x2="896" y2="216" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
           <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
         </line>
-        <polygon points="902,255 894,250 894,260" fill="#00FF41" />
-        <circle cx="864" cy="255" r="3.5" fill="#D1FAE5"><animate attributeName="cx" values="864;898" dur="0.85s" begin="0.56s" repeatCount="indefinite" /></circle>
+        <polygon points="902,216 894,211 894,221" fill="#00FF41" />
+        <circle cx="864" cy="216" r="3.5" fill="#E6FFEE"><animate attributeName="cx" values="864;898" dur="0.85s" begin="0.56s" repeatCount="indefinite" /></circle>
 
-        <rect x="904" y="160" width="248" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="920" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">04 // BI FRONTEND</text>
-        <text x="920" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">Next.js 15+ BI</text>
-        <text x="920" y="244" class="mono" font-size="11.5" fill="#4E8A57">Live market dashboard</text>
-        <text x="920" y="262" class="mono" font-size="11.5" fill="#4E8A57">&amp; revenue benchmarks</text>
-        <rect x="920" y="310" width="216" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="1028" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Next.js · TypeScript</text>
+        <rect x="904" y="124" width="236" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="922" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">04 · BI FRONTEND</text>
+        <text x="922" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Next.js 15+ BI</text>
+        <text x="922" y="204" class="mono" font-size="11.5" fill="#6AA876">Live market dashboard</text>
+        <text x="922" y="222" class="mono" font-size="11.5" fill="#6AA876">&amp; revenue benchmarks</text>
+        <rect x="922" y="266" width="200" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="1022" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Next.js · TypeScript</text>
       </g>
 
       
       
       
-      <g opacity="0">
-        <animate attributeName="opacity" values="0;0;0;1;1;0" keyTimes="0;0.749;0.75;0.775;0.985;1" dur="24s" repeatCount="indefinite" />
-        <animateTransform attributeName="transform" type="translate" values="30 0;30 0;0 0;0 0;-30 0" keyTimes="0;0.75;0.775;0.985;1" dur="24s" repeatCount="indefinite" />
+      <g transform="translate(3540, 0)">
+        <line x1="150" y1="322" x2="150" y2="408" stroke="#16421D" stroke-width="3" />
+        <line x1="1030" y1="322" x2="1030" y2="408" stroke="#16421D" stroke-width="3" />
+        <line x1="40" y1="322" x2="1140" y2="322" stroke="#1E4D24" stroke-width="1.2" />
+        <text x="48" y="438" class="mono" font-size="10.5" fill="#4ADE80">ST // 04 · SYSTEMS, MOBILE &amp; GAME LAB</text>
 
-        <text x="28" y="72" class="mono" font-size="11" fill="#00FF41">[ARCHIVE]  DESKTOP · ANDROID · GAME DEV</text>
-        <text x="28" y="108" class="mono" font-size="26" font-weight="700" fill="#D1FAE5">Systems, Mobile &amp; Game Lab</text>
-        <text x="28" y="132" class="mono" font-size="11" fill="#3D7A47">Core Engineering Builds  |  Java Desktop · Native Android · REST API · Unity 3D</text>
+        <rect x="40" y="28" width="30" height="2.5" rx="1" fill="#00FF41" />
+        <text x="80" y="33" class="mono" font-size="10.5" letter-spacing="1.6" fill="#4ADE80">DESKTOP · ANDROID · GAME DEV</text>
+        <text x="40" y="74" class="sans" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#E6FFEE">Systems, Mobile &amp; Game Lab</text>
+        <text x="40" y="97" class="mono" font-size="11" fill="#4E8A57">Java Desktop · Native Android · SQLite · REST APIs · Unity 3D &amp; C#</text>
 
         
-        <rect x="870" y="54" width="282" height="86" fill="#0B140C" stroke="#1E4D24" />
-        <text x="884" y="72" class="mono" font-size="10" fill="#00FF41">RADAR_SCAN</text>
-        <text x="884" y="92" class="mono" font-size="10.5" fill="#4E8A57">MODULES : 04</text>
-        <text x="884" y="110" class="mono" font-size="10.5" fill="#4E8A57">RUNTIME : JVM / C#</text>
-        <text x="884" y="128" class="mono" font-size="10.5" fill="#86EFAC">STATUS  : OK</text>
-        <g transform="translate(1106, 97)">
-          <circle cx="0" cy="0" r="28" fill="none" stroke="#1E4D24" stroke-width="1" />
-          <circle cx="0" cy="0" r="16" fill="none" stroke="#1E4D24" stroke-width="1" />
-          <line x1="-28" y1="0" x2="28" y2="0" stroke="#1A3A1E" />
-          <line x1="0" y1="-28" x2="0" y2="28" stroke="#1A3A1E" />
-          <path d="M 0 0 L 0 -28 A 28 28 0 0 1 24 -14 Z" fill="#00FF41" fill-opacity="0.32">
+        <rect x="862" y="26" width="278" height="78" rx="8" fill="url(#cardBg)" stroke="#16421D" />
+        <text x="878" y="46" class="mono" font-size="10.5" fill="#00FF41">CORE BUILDS</text>
+        <text x="878" y="66" class="mono" font-size="10.5" fill="#6AA876">04 MODULES</text>
+        <text x="878" y="86" class="mono" font-size="10.5" fill="#86EFAC">JVM · ANDROID · UNITY</text>
+        <g transform="translate(1098, 65)">
+          <circle cx="0" cy="0" r="25" fill="none" stroke="#1E4D24" stroke-width="1" />
+          <circle cx="0" cy="0" r="14" fill="none" stroke="#1E4D24" stroke-width="1" />
+          <line x1="-25" y1="0" x2="25" y2="0" stroke="#163B1C" />
+          <line x1="0" y1="-25" x2="0" y2="25" stroke="#163B1C" />
+          <path d="M 0 0 L 0 -25 A 25 25 0 0 1 22 -12 Z" fill="#00FF41" fill-opacity="0.32">
             <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2s" repeatCount="indefinite" />
           </path>
-          <circle cx="10" cy="-9" r="2.2" fill="#D1FAE5"><animate attributeName="opacity" values="1;0.1;1" dur="1s" repeatCount="indefinite" /></circle>
-          <circle cx="-11" cy="9" r="2.2" fill="#00FF41"><animate attributeName="opacity" values="0.1;1;0.1" dur="1s" repeatCount="indefinite" /></circle>
+          <circle cx="9" cy="-8" r="2" fill="#E6FFEE"><animate attributeName="opacity" values="1;0.1;1" dur="1s" repeatCount="indefinite" /></circle>
+          <circle cx="-10" cy="8" r="2" fill="#00FF41"><animate attributeName="opacity" values="0.1;1;0.1" dur="1s" repeatCount="indefinite" /></circle>
         </g>
 
         
-        <rect x="28" y="160" width="266" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="44" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">DESKTOP // INVENTORY</text>
-        <text x="44" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">Java POS System</text>
-        <text x="44" y="244" class="mono" font-size="11.5" fill="#4E8A57">Desktop stock control,</text>
-        <text x="44" y="262" class="mono" font-size="11.5" fill="#4E8A57">billing &amp; reporting</text>
-        <rect x="44" y="310" width="234" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="161" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Java · SQLite</text>
+        <rect x="40" y="124" width="260" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="58" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">DESKTOP · INVENTORY</text>
+        <text x="58" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Java POS System</text>
+        <text x="58" y="204" class="mono" font-size="11.5" fill="#6AA876">Desktop stock control,</text>
+        <text x="58" y="222" class="mono" font-size="11.5" fill="#6AA876">billing &amp; reporting</text>
+        <rect x="58" y="266" width="224" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="170" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Java · SQLite</text>
 
-        <rect x="314" y="160" width="266" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="330" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">MOBILE // NATIVE</text>
-        <text x="330" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">Android Data App</text>
-        <text x="330" y="244" class="mono" font-size="11.5" fill="#4E8A57">Native mobile CRUD &amp;</text>
-        <text x="330" y="262" class="mono" font-size="11.5" fill="#4E8A57">local SQLite storage</text>
-        <rect x="330" y="310" width="234" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="447" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Java · Android · SQLite</text>
+        <rect x="320" y="124" width="260" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="338" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">MOBILE · NATIVE</text>
+        <text x="338" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Android Data App</text>
+        <text x="338" y="204" class="mono" font-size="11.5" fill="#6AA876">Native mobile CRUD &amp;</text>
+        <text x="338" y="222" class="mono" font-size="11.5" fill="#6AA876">local SQLite storage</text>
+        <rect x="338" y="266" width="224" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="450" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Java · Android · SQLite</text>
 
-        <rect x="600" y="160" width="266" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="616" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">2D GAME // API</text>
-        <text x="616" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">Cyber Gatekeeper</text>
-        <text x="616" y="244" class="mono" font-size="11.5" fill="#4E8A57">2D logic maze game +</text>
-        <text x="616" y="262" class="mono" font-size="11.5" fill="#4E8A57">external image API</text>
-        <rect x="616" y="310" width="234" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="733" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Java · REST API</text>
+        <rect x="600" y="124" width="260" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="618" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">2D GAME · API</text>
+        <text x="618" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Cyber Gatekeeper</text>
+        <text x="618" y="204" class="mono" font-size="11.5" fill="#6AA876">2D logic maze game +</text>
+        <text x="618" y="222" class="mono" font-size="11.5" fill="#6AA876">external image API</text>
+        <rect x="618" y="266" width="224" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="730" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Java · REST API</text>
 
-        <rect x="886" y="160" width="266" height="190" fill="#0B140C" stroke="#1E4D24" />
-        <text x="902" y="186" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">3D GAME // UNITY</text>
-        <text x="902" y="218" class="mono" font-size="15.5" font-weight="700" fill="#D1FAE5">EXE 2025 Build</text>
-        <text x="902" y="244" class="mono" font-size="11.5" fill="#4E8A57">Competitive 3D game</text>
-        <text x="902" y="262" class="mono" font-size="11.5" fill="#4E8A57">&amp; system design doc</text>
-        <rect x="902" y="310" width="234" height="24" fill="#060A06" stroke="#1A3A1E" />
-        <text x="1019" y="326" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Unity 3D · C#</text>
+        <rect x="880" y="124" width="260" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="898" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">3D GAME · UNITY</text>
+        <text x="898" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">EXE 2025 Build</text>
+        <text x="898" y="204" class="mono" font-size="11.5" fill="#6AA876">Competitive 3D build</text>
+        <text x="898" y="222" class="mono" font-size="11.5" fill="#6AA876">&amp; system design doc</text>
+        <rect x="898" y="266" width="224" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="1010" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">Unity 3D · C#</text>
       </g>
 
       
-      <rect x="-110" y="42" width="100" height="328" fill="url(#greenLaser)" opacity="0">
-        <animate attributeName="x" values="-110;-110;1200;1200" keyTimes="0;0.935;0.995;1" dur="6s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0;0;0.95;0.95;0" keyTimes="0;0.935;0.945;0.99;1" dur="6s" repeatCount="indefinite" />
-      </rect>
+      
+      
+      <g transform="translate(4720, 0)">
+        <line x1="150" y1="322" x2="150" y2="408" stroke="#16421D" stroke-width="3" />
+        <line x1="1030" y1="322" x2="1030" y2="408" stroke="#16421D" stroke-width="3" />
+        <line x1="40" y1="322" x2="1140" y2="322" stroke="#1E4D24" stroke-width="1.2" />
+        <text x="48" y="438" class="mono" font-size="10.5" fill="#4ADE80">ST // 01 · AURACUE</text>
+
+        <rect x="40" y="28" width="30" height="2.5" rx="1" fill="#00FF41" />
+        <text x="80" y="33" class="mono" font-size="10.5" letter-spacing="1.6" fill="#4ADE80">AI · REAL-TIME AUDIO TELEMETRY</text>
+        <text x="40" y="74" class="sans" font-size="32" font-weight="800" letter-spacing="-0.5" fill="#E6FFEE">AuraCue</text>
+        <text x="188" y="72" class="mono" font-size="13" fill="#86EFAC">— Live DJ Track Recommendation Engine</text>
+        <text x="40" y="97" class="mono" font-size="11" fill="#4E8A57">Python 3.12 · scikit-learn · SQLite · Rekordbox WebSockets · Telegram Bot</text>
+
+        <rect x="862" y="26" width="278" height="78" rx="8" fill="url(#cardBg)" stroke="#16421D" />
+        <text x="878" y="44" class="mono" font-size="10" fill="#00FF41">128.0 BPM</text>
+        <text x="1124" y="44" text-anchor="end" class="mono" font-size="10" fill="#86EFAC">KEY 8A</text>
+        <g transform="translate(878, 52)">
+          <rect x="0" y="16" width="12" height="26" rx="1.5" fill="#16A34A"><animate attributeName="height" values="10;38;16;30;10" dur="0.85s" repeatCount="indefinite" /><animate attributeName="y" values="32;4;26;12;32" dur="0.85s" repeatCount="indefinite" /></rect>
+          <rect x="19" y="8" width="12" height="34" rx="1.5" fill="#22C55E"><animate attributeName="height" values="28;10;40;16;28" dur="0.72s" repeatCount="indefinite" /><animate attributeName="y" values="14;32;2;26;14" dur="0.72s" repeatCount="indefinite" /></rect>
+          <rect x="38" y="14" width="12" height="28" rx="1.5" fill="#00FF41"><animate attributeName="height" values="14;40;12;34;14" dur="0.95s" repeatCount="indefinite" /><animate attributeName="y" values="28;2;30;8;28" dur="0.95s" repeatCount="indefinite" /></rect>
+          <rect x="57" y="6" width="12" height="36" rx="1.5" fill="#22C55E"><animate attributeName="height" values="36;12;30;10;36" dur="0.8s" repeatCount="indefinite" /><animate attributeName="y" values="6;30;12;32;6" dur="0.8s" repeatCount="indefinite" /></rect>
+          <rect x="76" y="20" width="12" height="22" rx="1.5" fill="#16A34A"><animate attributeName="height" values="10;34;22;40;10" dur="0.68s" repeatCount="indefinite" /><animate attributeName="y" values="32;8;20;2;32" dur="0.68s" repeatCount="indefinite" /></rect>
+          <rect x="95" y="10" width="12" height="32" rx="1.5" fill="#00FF41"><animate attributeName="height" values="26;42;12;30;26" dur="0.9s" repeatCount="indefinite" /><animate attributeName="y" values="16;0;30;12;16" dur="0.9s" repeatCount="indefinite" /></rect>
+          <rect x="114" y="16" width="12" height="26" rx="1.5" fill="#22C55E"><animate attributeName="height" values="18;10;38;14;18" dur="0.76s" repeatCount="indefinite" /><animate attributeName="y" values="24;32;4;28;24" dur="0.76s" repeatCount="indefinite" /></rect>
+          <rect x="133" y="8" width="12" height="34" rx="1.5" fill="#00FF41"><animate attributeName="height" values="32;12;28;40;32" dur="1.05s" repeatCount="indefinite" /><animate attributeName="y" values="10;30;14;2;10" dur="1.05s" repeatCount="indefinite" /></rect>
+          <rect x="152" y="18" width="12" height="24" rx="1.5" fill="#16A34A"><animate attributeName="height" values="12;36;16;28;12" dur="0.64s" repeatCount="indefinite" /><animate attributeName="y" values="30;6;26;14;30" dur="0.64s" repeatCount="indefinite" /></rect>
+          <rect x="171" y="12" width="12" height="30" rx="1.5" fill="#22C55E"><animate attributeName="height" values="26;10;40;14;26" dur="0.84s" repeatCount="indefinite" /><animate attributeName="y" values="16;32;2;28;16" dur="0.84s" repeatCount="indefinite" /></rect>
+          <rect x="190" y="20" width="12" height="22" rx="1.5" fill="#00FF41"><animate attributeName="height" values="14;32;10;36;14" dur="0.74s" repeatCount="indefinite" /><animate attributeName="y" values="28;10;32;6;28" dur="0.74s" repeatCount="indefinite" /></rect>
+          <rect x="209" y="10" width="12" height="32" rx="1.5" fill="#22C55E"><animate attributeName="height" values="34;14;28;10;34" dur="0.88s" repeatCount="indefinite" /><animate attributeName="y" values="8;28;14;32;8" dur="0.88s" repeatCount="indefinite" /></rect>
+          <rect x="228" y="18" width="12" height="24" rx="1.5" fill="#16A34A"><animate attributeName="height" values="16;38;12;30;16" dur="0.78s" repeatCount="indefinite" /><animate attributeName="y" values="26;4;30;12;26" dur="0.78s" repeatCount="indefinite" /></rect>
+        </g>
+
+        <rect x="40" y="124" width="244" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="58" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">01 · INGEST</text>
+        <text x="58" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Rekordbox &amp; Bot</text>
+        <text x="58" y="204" class="mono" font-size="11.5" fill="#6AA876">Live deck BPM/Key sync</text>
+        <text x="58" y="222" class="mono" font-size="11.5" fill="#6AA876">+ crowd Telegram queue</text>
+        <rect x="58" y="266" width="208" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="162" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">WS v6.7.0 · Telegram API</text>
+
+        <line x1="288" y1="216" x2="320" y2="216" stroke="#166534" stroke-width="2" />
+        <line x1="288" y1="216" x2="320" y2="216" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
+          <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
+        </line>
+        <polygon points="326,216 318,211 318,221" fill="#00FF41" />
+        <circle cx="288" cy="216" r="3.5" fill="#E6FFEE"><animate attributeName="cx" values="288;322" dur="0.85s" repeatCount="indefinite" /></circle>
+
+        <rect x="328" y="124" width="244" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="346" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">02 · FEATURE STORE</text>
+        <text x="346" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">SQLite Crate DB</text>
+        <text x="346" y="204" class="mono" font-size="11.5" fill="#6AA876">Harmonic key index &amp;</text>
+        <text x="346" y="222" class="mono" font-size="11.5" fill="#6AA876">fast local crate lookup</text>
+        <rect x="346" y="266" width="208" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="450" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">auracue_crate.db</text>
+
+        <line x1="576" y1="216" x2="608" y2="216" stroke="#166534" stroke-width="2" />
+        <line x1="576" y1="216" x2="608" y2="216" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
+          <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
+        </line>
+        <polygon points="614,216 606,211 606,221" fill="#00FF41" />
+        <circle cx="576" cy="216" r="3.5" fill="#E6FFEE"><animate attributeName="cx" values="576;610" dur="0.85s" begin="0.28s" repeatCount="indefinite" /></circle>
+
+        <rect x="616" y="124" width="244" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="634" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">03 · ML INFERENCE</text>
+        <text x="634" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Random Forest</text>
+        <text x="634" y="204" class="mono" font-size="11.5" fill="#6AA876">500-tree classifier on</text>
+        <text x="634" y="222" class="mono" font-size="11.5" fill="#6AA876">1,510 set transitions</text>
+        <rect x="634" y="266" width="208" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="738" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">scikit-learn · joblib</text>
+
+        <line x1="864" y1="216" x2="896" y2="216" stroke="#166534" stroke-width="2" />
+        <line x1="864" y1="216" x2="896" y2="216" stroke="#00FF41" stroke-width="2" stroke-dasharray="5 5">
+          <animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.65s" repeatCount="indefinite" />
+        </line>
+        <polygon points="902,216 894,211 894,221" fill="#00FF41" />
+        <circle cx="864" cy="216" r="3.5" fill="#E6FFEE"><animate attributeName="cx" values="864;898" dur="0.85s" begin="0.56s" repeatCount="indefinite" /></circle>
+
+        <rect x="904" y="124" width="236" height="184" rx="10" fill="url(#cardBg)" stroke="#184720" />
+        <text x="922" y="150" class="mono" font-size="10.5" font-weight="700" fill="#00FF41">04 · DESKTOP HUD</text>
+        <text x="922" y="180" class="sans" font-size="16" font-weight="700" fill="#E6FFEE">Live DJ Overlay</text>
+        <text x="922" y="204" class="mono" font-size="11.5" fill="#6AA876">Standalone .exe live</text>
+        <text x="922" y="222" class="mono" font-size="11.5" fill="#6AA876">ranked cue interface</text>
+        <rect x="922" y="266" width="200" height="24" rx="6" fill="#050A06" stroke="#163B1C" />
+        <text x="1022" y="282" text-anchor="middle" class="mono" font-size="10.5" fill="#86EFAC">CustomTkinter · .exe</text>
+      </g>
     </g>
 
     
-    <line x1="28" y1="372" x2="1152" y2="372" stroke="#1A3A1E" stroke-width="1" />
+    
+    
+    
+    
+    <g id="stickRunnerPos" transform="translate(130, 385)">
+      <animateTransform attributeName="transform" type="translate" values="130 385;880 385;130 385" keyTimes="0;0.62;1" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.22 1" dur="7s" repeatCount="indefinite" />
 
-    <g>
-      <rect x="28" y="382" width="266" height="32" fill="#0B140C" stroke="#1A3A1E" />
-      <text x="42" y="401" class="mono" font-size="11" font-weight="700" fill="#4ADE80">01:AURACUE</text>
-      <text x="282" y="401" text-anchor="end" class="mono" font-size="10" fill="#3D7A47">ML/AUDIO</text>
-      <rect x="29" y="411" width="0" height="2.5" fill="#00FF41">
-        <animate attributeName="width" values="0;264;0;0" keyTimes="0;0.249;0.25;1" dur="24s" repeatCount="indefinite" />
-      </rect>
-    </g>
+      
+      <ellipse cx="0" cy="23.5" rx="14" ry="3.2" fill="#00FF41" fill-opacity="0.22">
+        <animate attributeName="rx" values="14;10;14" dur="0.35s" repeatCount="indefinite" />
+      </ellipse>
 
-    <g>
-      <rect x="314" y="382" width="266" height="32" fill="#0B140C" stroke="#1A3A1E" />
-      <text x="328" y="401" class="mono" font-size="11" font-weight="700" fill="#4ADE80">02:JAYASAHAN</text>
-      <text x="568" y="401" text-anchor="end" class="mono" font-size="10" fill="#3D7A47">POS/QA</text>
-      <rect x="315" y="411" width="0" height="2.5" fill="#00FF41">
-        <animate attributeName="width" values="0;0;264;0;0" keyTimes="0;0.25;0.499;0.5;1" dur="24s" repeatCount="indefinite" />
-      </rect>
-    </g>
+      
+      <circle cx="-12" cy="22" r="2" fill="#4ADE80" opacity="0">
+        <animate attributeName="opacity" values="0;0.8;0" dur="0.5s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="-10;-34" dur="0.5s" repeatCount="indefinite" />
+        <animate attributeName="cy" values="22;14" dur="0.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="-16" cy="23" r="1.4" fill="#00FF41" opacity="0">
+        <animate attributeName="opacity" values="0;0.65;0" dur="0.65s" begin="0.22s" repeatCount="indefinite" />
+        <animate attributeName="cx" values="-12;-40" dur="0.65s" begin="0.22s" repeatCount="indefinite" />
+        <animate attributeName="cy" values="23;18" dur="0.65s" begin="0.22s" repeatCount="indefinite" />
+      </circle>
 
-    <g>
-      <rect x="600" y="382" width="266" height="32" fill="#0B140C" stroke="#1A3A1E" />
-      <text x="614" y="401" class="mono" font-size="11" font-weight="700" fill="#4ADE80">03:LIGHTHOUSE</text>
-      <text x="854" y="401" text-anchor="end" class="mono" font-size="10" fill="#3D7A47">SAAS/BI</text>
-      <rect x="601" y="411" width="0" height="2.5" fill="#00FF41">
-        <animate attributeName="width" values="0;0;264;0;0" keyTimes="0;0.5;0.749;0.75;1" dur="24s" repeatCount="indefinite" />
-      </rect>
-    </g>
+      
+      <g id="stickBounce">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="0.35s" repeatCount="indefinite" />
 
-    <g>
-      <rect x="886" y="382" width="266" height="32" fill="#0B140C" stroke="#1A3A1E" />
-      <text x="900" y="401" class="mono" font-size="11" font-weight="700" fill="#4ADE80">04:ARCHIVE</text>
-      <text x="1140" y="401" text-anchor="end" class="mono" font-size="10" fill="#3D7A47">JAVA/3D</text>
-      <rect x="887" y="411" width="0" height="2.5" fill="#00FF41">
-        <animate attributeName="width" values="0;0;264;0" keyTimes="0;0.75;0.999;1" dur="24s" repeatCount="indefinite" />
-      </rect>
+        
+        <g stroke="#15803D" stroke-width="2.6" stroke-linecap="round">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="34;-10;-38;0;34" dur="0.7s" repeatCount="indefinite" />
+            <line x1="0" y1="0" x2="0" y2="12" />
+            <g transform="translate(0, 12)">
+              <animateTransform attributeName="transform" type="rotate" values="55;68;12;6;55" dur="0.7s" repeatCount="indefinite" additive="sum" />
+              <line x1="0" y1="0" x2="0" y2="12" />
+              <line x1="0" y1="12" x2="4" y2="12" />
+            </g>
+          </g>
+        </g>
+
+        
+        <g transform="translate(5, -17)" stroke="#15803D" stroke-width="2.3" stroke-linecap="round">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="-40;34;-40" dur="0.7s" repeatCount="indefinite" />
+            <line x1="0" y1="0" x2="0" y2="9.5" />
+            <g transform="translate(0, 9.5)">
+              <animateTransform attributeName="transform" type="rotate" values="-68;-45;-68" dur="0.7s" repeatCount="indefinite" additive="sum" />
+              <line x1="0" y1="0" x2="0" y2="8.5" />
+            </g>
+          </g>
+        </g>
+
+        
+        <line x1="0" y1="0" x2="5" y2="-18" stroke="#00FF41" stroke-width="3" stroke-linecap="round" />
+
+        
+        <g transform="translate(6, -26)">
+          
+          <polygon points="-4,-3 -52,-54 -18,-62" fill="#00FF41" fill-opacity="0.075">
+            <animate attributeName="opacity" values="0.3;0.85;1;0.4;0.3" keyTimes="0;0.28;0.62;0.88;1" dur="7s" repeatCount="indefinite" />
+          </polygon>
+
+          
+          <circle cx="0" cy="0" r="6.5" fill="#060E08" stroke="#00FF41" stroke-width="2.4" />
+
+          
+          <circle cx="-2.2" cy="-2.2" r="1.7" fill="#E6FFEE">
+            <animate attributeName="cx" values="2.5;-1.8;-3.2;-3.2;2.5" keyTimes="0;0.24;0.55;0.82;1" dur="7s" repeatCount="indefinite" />
+            <animate attributeName="cy" values="-1.8;-2.8;-2.4;-2.4;-1.8" keyTimes="0;0.24;0.55;0.82;1" dur="7s" repeatCount="indefinite" />
+          </circle>
+        </g>
+
+        
+        <g stroke="#00FF41" stroke-width="2.8" stroke-linecap="round">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="-38;0;34;-10;-38" dur="0.7s" repeatCount="indefinite" />
+            <line x1="0" y1="0" x2="0" y2="12" />
+            <g transform="translate(0, 12)">
+              <animateTransform attributeName="transform" type="rotate" values="12;6;55;68;12" dur="0.7s" repeatCount="indefinite" additive="sum" />
+              <line x1="0" y1="0" x2="0" y2="12" />
+              <line x1="0" y1="12" x2="4" y2="12" />
+            </g>
+          </g>
+        </g>
+
+        
+        <g transform="translate(5, -17)" stroke="#00FF41" stroke-width="2.4" stroke-linecap="round">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="34;-40;34" dur="0.7s" repeatCount="indefinite" />
+            <line x1="0" y1="0" x2="0" y2="9.5" />
+            <g transform="translate(0, 9.5)">
+              <animateTransform attributeName="transform" type="rotate" values="-45;-68;-45" dur="0.7s" repeatCount="indefinite" additive="sum" />
+              <line x1="0" y1="0" x2="0" y2="8.5" />
+            </g>
+          </g>
+        </g>
+      </g>
     </g>
 
     
-    <rect x="1" y="1" width="1178" height="428" rx="6" fill="none" stroke="#1E4D24" stroke-width="1.5" />
+    <rect x="0" y="0" width="1180" height="450" fill="url(#scan)" pointer-events="none" />
+    <rect x="0" y="0" width="1180" height="450" fill="url(#vignette)" pointer-events="none" />
   </g>
 </svg>
