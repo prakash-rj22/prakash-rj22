@@ -7,11 +7,28 @@
 ---
 
 ### Projects
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./arch-auracue-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./arch-auracue-light.svg">
-  <img src="./arch-auracue-dark.svg" alt="AuraCue System Architecture" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./projects-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./projects-light.svg">
+  <img src="./projects-dark.svg" alt="Prakash - Animated Project Showcase" width="100%">
 </picture>
+
+<details>
+  <summary><b>View all project links & details</b></summary>
+  <br>
+
+| Project | Category | Access |
+| :--- | :--- | :--- |
+| **[AuraCue](https://github.com/prakash-rj22/AURA-cue)** | AI / Real-Time Audio ML | Public |
+| **Lanka LightHouse** | Hospitality BI & Rate-Tracking SaaS | Private |
+| **JayasahanSuper Smart POS** | Full-Stack Retail & QA Automation | Client |
+| **[Java POS & Inventory System](https://github.com/prakash-rj22/java-inventory-pos)** | Desktop Inventory & Sales | Public |
+| **[Android Data Storage App](https://github.com/prakash-rj22/android-java-app)** | Native Android (Java / SQLite) | Public |
+| **[The Cyber Gatekeeper](https://github.com/prakash-rj22/the-cyber-gatekeeper)** | 2D Java Logic Game & REST API | Public |
+| **[EXE 2025 Game Prototype](https://github.com/prakash-rj22/exe-2025-game)** | Unity 3D Competition Build | Public |
+
+</details>
 
 **Full-Stack Web & Cloud SaaS**
 
