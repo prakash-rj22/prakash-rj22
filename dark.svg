@@ -1,311 +1,331 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-label="Prakash - Freelance Software Developer, Full-Stack and Applied ML Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="620" viewBox="0 0 1180 620" role="img" aria-label="Prakash - Linux Terminal Developer Profile">
   <defs>
-    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#030712" />
-      <stop offset="50%" stop-color="#07111F" />
-      <stop offset="100%" stop-color="#0B1220" />
+    <linearGradient id="termBgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05080F" />
+      <stop offset="55%" stop-color="#090F1C" />
+      <stop offset="100%" stop-color="#0B1324" />
     </linearGradient>
 
-    <radialGradient id="glowViolet" cx="18%" cy="22%" r="55%">
-      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.24" />
-      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
-    </radialGradient>
-
-    <radialGradient id="glowCyan" cx="85%" cy="28%" r="55%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
-    </radialGradient>
-
-    <radialGradient id="glowEmerald" cx="72%" cy="88%" r="50%">
+    <radialGradient id="termGlow1" cx="22%" cy="35%" r="55%">
       <stop offset="0%" stop-color="#10B981" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
     </radialGradient>
 
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.65" />
-      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="#10B981" stop-opacity="0.65" />
-    </linearGradient>
-
-    <linearGradient id="panelGlass" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.72" />
-      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.46" />
-    </linearGradient>
-
-    <linearGradient id="asciiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#A78BFA" />
-      <stop offset="50%" stop-color="#22D3EE" />
-      <stop offset="100%" stop-color="#34D399" />
-    </linearGradient>
-
-    <linearGradient id="scanlineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
-      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.28" />
+    <radialGradient id="termGlow2" cx="82%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.13" />
       <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="termBorderDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.55" />
     </linearGradient>
 
-    <pattern id="techGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
+    <linearGradient id="asciiPortraitDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="52%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+
+    <pattern id="crtLinesDark" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#94A3B8" stroke-opacity="0.045" stroke-width="1" />
     </pattern>
 
-    <clipPath id="outerClip">
-      <rect x="1" y="1" width="1178" height="608" rx="22" />
+    <clipPath id="winClipDark">
+      <rect x="1" y="1" width="1178" height="618" rx="16" />
     </clipPath>
 
-    <clipPath id="asciiClip">
-      <rect x="52" y="106" width="380" height="314" rx="12" />
+    <clipPath id="portraitClipDark">
+      <rect x="38" y="94" width="468" height="398" rx="10" />
     </clipPath>
+
+    
+    <g id="monkeyArtDark" text-anchor="middle" xml:space="preserve">
+      <text x="272" y="122" class="ascii">                ..-+*####*+-..                </text>
+      <text x="272" y="136.2" class="ascii">            .-+#%@@@@@@@@@@@@%#+-.            </text>
+      <text x="272" y="150.4" class="ascii">          .+#@@@@@@%%%%%%%%@@@@@@#+.          </text>
+      <text x="272" y="164.6" class="ascii">         +#@@@@%#*++======++*#%@@@@#+         </text>
+      <text x="272" y="178.8" class="ascii">        #@@@@%*+:..  .::.  ..:+*%@@@@#        </text>
+      <text x="272" y="193" class="ascii">  .---.#@@@%+:   .:+*####*+:.   :+%@@@#.---.  </text>
+      <text x="272" y="207.2" class="ascii"> +#%%##@@@#:   .*#%@@@@@@@@%#*.   :#@@@##%%#+ </text>
+      <text x="272" y="221.4" class="ascii"> #@*.:#@@%+.  .+@%#*+====+*#%@+.  .+%@@#:.*@# </text>
+      <text x="272" y="235.6" class="ascii"> #@: :#@@#=+==========++==========+=#@@#: :@# </text>
+      <text x="272" y="249.8" class="ascii"> #@: :#@@#|| ##///### || ##///### ||#@@#: :@# </text>
+      <text x="272" y="264" class="ascii"> #@*.:#@@#|| ######## || ######## ||#@@#:.*@# </text>
+      <text x="272" y="278.2" class="ascii"> +#%%##@@#\\ +######+ /\ +######+ //#@@##%%#+ </text>
+      <text x="272" y="292.4" class="ascii">  .---.#@@%# +------+    +------+ #%@@#.---.  </text>
+      <text x="272" y="306.6" class="ascii">      #@@@%+:.        ..        .:+%@@@#      </text>
+      <text x="272" y="320.8" class="ascii">     #@@@@%#*:     :+*  *+:     :*#%@@@@#     </text>
+      <text x="272" y="335" class="ascii">    .%@@@@@%#+.    :#@  @#:    .+#%@@@@@%.    </text>
+      <text x="272" y="349.2" class="ascii">    #@@@@@@%#*:     ..  ..     :*#%@@@@@@#    </text>
+      <text x="272" y="363.4" class="ascii">    #@@@@@@@%#+:.            .:+#%@@@@@@@#    </text>
+      <text x="272" y="377.6" class="ascii">    #@@@@@@%#++:  \========/  :++#%@@@@@@#    </text>
+      <text x="272" y="391.8" class="ascii">    .%@@@@@@%#++:.  ------  .:++#%@@@@@@%.    </text>
+      <text x="272" y="406" class="ascii">     #@@@@@@@%#++:.        .:++#%@@@@@@@#     </text>
+      <text x="272" y="420.2" class="ascii">      +#@@@@@@@@%##*+:..:+*##%@@@@@@@@#+      </text>
+      <text x="272" y="434.4" class="ascii">        .:+#@@@@@@@@@@%%@@@@@@@@@@#+:.        </text>
+      <text x="272" y="448.6" class="ascii">           .:+*#%@@@@@@@@@@@@%#*+:.           </text>
+      <text x="272" y="462.8" class="ascii">               ..::+*####*+::..               </text>
+    </g>
 
     <style>
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-      .ascii { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; letter-spacing: 0.6px; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .ascii { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size: 12px; letter-spacing: 0.6px; white-space: pre; }
     </style>
   </defs>
 
-  <g clip-path="url(#outerClip)">
+  <g clip-path="url(#winClipDark)">
     
-    <rect x="1" y="1" width="1178" height="608" rx="22" fill="url(#bgDark)" />
-    <rect x="1" y="1" width="1178" height="608" fill="url(#techGrid)" />
-    <rect x="1" y="1" width="1178" height="608" fill="url(#glowViolet)">
-      <animate attributeName="opacity" values="0.85;1;0.85" dur="8s" repeatCount="indefinite" />
-    </rect>
-    <rect x="1" y="1" width="1178" height="608" fill="url(#glowCyan)">
-      <animate attributeName="opacity" values="1;0.75;1" dur="9s" repeatCount="indefinite" />
-    </rect>
-    <rect x="1" y="1" width="1178" height="608" fill="url(#glowEmerald)" />
+    <rect x="1" y="1" width="1178" height="618" rx="16" fill="url(#termBgDark)" />
+    <rect x="1" y="1" width="1178" height="618" fill="url(#crtLinesDark)" />
+    <rect x="1" y="1" width="1178" height="618" fill="url(#termGlow1)" />
+    <rect x="1" y="1" width="1178" height="618" fill="url(#termGlow2)" />
 
     
-    <circle cx="140" cy="520" r="2" fill="#22D3EE" opacity="0.45">
-      <animate attributeName="cy" values="520;490;520" dur="7s" repeatCount="indefinite" />
+    <rect x="1" y="1" width="1178" height="42" fill="#0F172A" fill-opacity="0.9" />
+    <line x1="1" y1="43" x2="1179" y2="43" stroke="#334155" stroke-width="1" />
+
+    
+    <circle cx="24" cy="22" r="5.5" fill="#EF4444" />
+    <circle cx="42" cy="22" r="5.5" fill="#F59E0B" />
+    <circle cx="60" cy="22" r="5.5" fill="#10B981" />
+
+    
+    <text x="590" y="26" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#CBD5E1">prakash@arch-linux: ~/prakash-rj22 (zsh)</text>
+
+    
+    <rect x="1054" y="11" width="104" height="22" rx="6" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.4" />
+    <circle cx="1068" cy="22" r="3.5" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite" />
     </circle>
-    <circle cx="980" cy="145" r="2.5" fill="#A78BFA" opacity="0.4">
-      <animate attributeName="cy" values="145;170;145" dur="8s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="620" cy="560" r="2" fill="#34D399" opacity="0.45">
-      <animate attributeName="cy" values="560;535;560" dur="6.5s" repeatCount="indefinite" />
-    </circle>
+    <text x="1079" y="26" class="mono" font-size="10.5" font-weight="600" fill="#34D399">TTY1 · LIVE</text>
 
     
-    <rect x="1" y="1" width="1178" height="45" fill="#0F172A" fill-opacity="0.65" />
-    <line x1="1" y1="46" x2="1179" y2="46" stroke="#94A3B8" stroke-opacity="0.16" stroke-width="1" />
-
-    <circle cx="28" cy="24" r="5.5" fill="#EF4444" />
-    <circle cx="46" cy="24" r="5.5" fill="#F59E0B" />
-    <circle cx="64" cy="24" r="5.5" fill="#10B981" />
-
-    <text x="86" y="28" class="mono" font-size="12.5" fill="#94A3B8">prakash@prakash-rj22:~</text>
-
-    <text x="730" y="28" class="mono" font-size="11.5" fill="#F8FAFC">README.md</text>
-    <line x1="730" y1="36" x2="793" y2="36" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" />
-    <text x="816" y="28" class="mono" font-size="11.5" fill="#64748B">SYSTEM.INFO</text>
-    <text x="916" y="28" class="mono" font-size="11.5" fill="#64748B">PROJECTS</text>
-    <text x="996" y="28" class="mono" font-size="11.5" fill="#64748B">STACK</text>
-
-    <rect x="1062" y="12" width="94" height="24" rx="12" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
-    <circle cx="1077" cy="24" r="3.5" fill="#10B981">
-      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
-    </circle>
-    <text x="1088" y="28" class="mono" font-size="10.5" font-weight="600" fill="#34D399">ONLINE</text>
-
     
-    <rect x="24" y="64" width="436" height="522" rx="16" fill="url(#panelGlass)" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1" />
-
-    <text x="44" y="89" class="mono" font-size="11" font-weight="600" letter-spacing="1.8" fill="#22D3EE">VISUAL.MAP</text>
-    <text x="440" y="89" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">NODE // 0x22</text>
-
     
-    <rect x="52" y="106" width="380" height="314" rx="12" fill="#030712" fill-opacity="0.65" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1" />
+    <g id="bootSequenceDark" pointer-events="none">
+      <rect x="24" y="60" width="1132" height="538" rx="12" fill="#04070D" fill-opacity="0.92" stroke="#1E293B" stroke-width="1" />
 
-    
-    <path d="M 62 126 L 62 116 L 72 116" fill="none" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.5" />
-    <path d="M 412 116 L 422 116 L 422 126" fill="none" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.5" />
-    <path d="M 62 400 L 62 410 L 72 410" fill="none" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.5" />
-    <path d="M 412 410 L 422 410 L 422 400" fill="none" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.5" />
+      <text x="54" y="102" class="mono" font-size="13" fill="#94A3B8">Arch Linux 6.11.6-arch1-1 (tty1)</text>
+      <text x="54" y="130" class="mono" font-size="13" fill="#CBD5E1">prakash-rj22 login: <tspan fill="#34D399" font-weight="700">prakash</tspan> (automatic login)</text>
 
-    
-    <g clip-path="url(#asciiClip)">
-      <g fill="url(#asciiGrad)" text-anchor="middle">
-        <text x="242" y="134" class="ascii" opacity="0.35">· · · : : + + * * # # # * * + + : : · · ·</text>
-        <text x="242" y="147" class="ascii" opacity="0.55">· : + * # @ @ @ @ @ @ @ @ @ @ # * + : ·</text>
-        <text x="242" y="160" class="ascii" opacity="0.75">: + # @ @ % % # # # # # % % @ @ # + :</text>
-        <text x="242" y="173" class="ascii" opacity="0.90">+ # @ % # * + : · · · : + * # % @ # +</text>
-        <text x="242" y="186" class="ascii"># @ % * + : ·             · : + * % @ #</text>
-        <text x="242" y="199" class="ascii">@ % # + :   [===]     [===]   : + # % @</text>
-        <text x="242" y="212" class="ascii">@ % * :   · | @ | --- | @ | ·   : * % @</text>
-        <text x="242" y="225" class="ascii">% # + ·     [===]     [===]     · + # %</text>
-        <text x="242" y="238" class="ascii"># * : ·           : :           · : * #</text>
-        <text x="242" y="251" class="ascii">* + : ·         · + + ·         · : + *</text>
-        <text x="242" y="264" class="ascii">+ : · ·         : * # * :         · · : +</text>
-        <text x="242" y="277" class="ascii">· : + ·         · + + ·         · + : ·</text>
-        <text x="242" y="290" class="ascii">  · + * :       : + * + :       : * + ·  </text>
-        <text x="242" y="303" class="ascii">    : # % * + : · · · · · : + * % # :    </text>
-        <text x="242" y="316" class="ascii">  · + * # @ % # * + + + * # % @ # * + ·  </text>
-        <text x="242" y="329" class="ascii">: + # @ % # * + : · · · : + * # % @ # + :</text>
-        <text x="242" y="342" class="ascii"># @ % # * + : ·   \   /   · : + * # % @ #</text>
-        <text x="242" y="355" class="ascii">@ % # * + : ·      \ /      · : + * # % @</text>
-        <text x="242" y="368" class="ascii">@ @ % # * + : ·     V     · : + * # % @ @</text>
-        <text x="242" y="381" class="ascii">@ @ @ % # * + : ·   |   · : + * # % @ @ @</text>
-        <text x="242" y="394" class="ascii">@ @ @ @ % # * + : · | · : + * # % @ @ @ @</text>
-        <text x="242" y="407" class="ascii"># # # # # % # * + : · : + * # % # # # # #</text>
-        <animate attributeName="opacity" values="0;1" dur="0.9s" fill="freeze" />
+      
+      <g opacity="0">
+        <text x="54" y="172" class="mono" font-size="12.5" fill="#94A3B8">[  <tspan fill="#34D399">OK</tspan>  ] Started <tspan fill="#F8FAFC">Prakash Developer Environment v2026.11</tspan></text>
+        <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.15s" fill="freeze" />
       </g>
 
       
-      <rect x="52" y="106" width="380" height="22" fill="url(#scanlineGrad)">
-        <animate attributeName="y" values="106;398;106" dur="6s" repeatCount="indefinite" />
+      <g opacity="0">
+        <text x="54" y="200" class="mono" font-size="12.5" fill="#94A3B8">[  <tspan fill="#34D399">OK</tspan>  ] Mounted <tspan fill="#F8FAFC">BSc (Hons) Computer Science · First Class Honours</tspan></text>
+        <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.45s" fill="freeze" />
+      </g>
+
+      
+      <g opacity="0">
+        <text x="54" y="228" class="mono" font-size="12.5" fill="#94A3B8">[  <tspan fill="#34D399">OK</tspan>  ] Loaded <tspan fill="#67E8F9">monkey_shades.ascii</tspan> with RGB glitch shader</text>
+        <animate attributeName="opacity" values="0;1" dur="0.15s" begin="0.78s" fill="freeze" />
+      </g>
+
+      
+      <g opacity="0">
+        <text x="54" y="256" class="mono" font-size="12.5" fill="#94A3B8">[  <tspan fill="#34D399">OK</tspan>  ] Synced <tspan fill="#A78BFA">AuraCue</tspan>, <tspan fill="#A78BFA">Lanka LightHouse</tspan> &amp; <tspan fill="#A78BFA">JayasahanSuper POS</tspan></text>
+        <animate attributeName="opacity" values="0;1" dur="0.15s" begin="1.12s" fill="freeze" />
+      </g>
+
+      
+      <g opacity="0">
+        <text x="54" y="298" class="mono" font-size="13" fill="#34D399">prakash@arch-linux:~$ <tspan fill="#F8FAFC">neofetch --profile --glitch</tspan></text>
+        <animate attributeName="opacity" values="0;1" dur="0.15s" begin="1.42s" fill="freeze" />
+      </g>
+
+      
+      <text x="54" y="346" class="mono" font-size="12" font-weight="600" fill="#22D3EE">INITIALIZING WORKSPACE...</text>
+      <rect x="54" y="360" width="520" height="16" rx="4" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <rect x="57" y="363" width="0" height="10" rx="2" fill="url(#asciiPortraitDark)">
+        <animate attributeName="width" from="0" to="514" dur="1.75s" begin="0.1s" fill="freeze" />
+      </rect>
+      <text x="588" y="372.5" class="mono" font-size="12" fill="#34D399">100%</text>
+
+      
+      <animate attributeName="opacity" values="1;1;0" keyTimes="0;0.84;1" dur="2.35s" fill="freeze" />
+      <set attributeName="visibility" to="hidden" begin="2.35s" fill="freeze" />
+    </g>
+
+    
+    
+    
+    <g id="mainTerminalDark" opacity="0">
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.82;1" dur="2.45s" fill="freeze" />
+
+      
+      <rect x="22" y="60" width="500" height="538" rx="12" fill="#060B14" fill-opacity="0.82" stroke="#1E293B" stroke-width="1" />
+
+      
+      <text x="38" y="81" class="mono" font-size="11" font-weight="700" fill="#34D399">[tty1] monkey_shades.ascii</text>
+      <text x="506" y="81" text-anchor="end" class="mono" font-size="10.5" fill="#64748B">46x25 · GLITCH</text>
+
+      
+      <rect x="38" y="94" width="468" height="398" rx="10" fill="#03060C" stroke="#34D399" stroke-opacity="0.22" stroke-width="1" />
+
+      
+      <path d="M 48 112 L 48 104 L 58 104" fill="none" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.5" />
+      <path d="M 486 104 L 496 104 L 496 112" fill="none" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.5" />
+      <path d="M 48 474 L 48 482 L 58 482" fill="none" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.5" />
+      <path d="M 486 482 L 496 482 L 496 474" fill="none" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.5" />
+
+      
+      <g clip-path="url(#portraitClipDark)">
+        
+        <use href="#monkeyArtDark" fill="#22D3EE" opacity="0">
+          <animate attributeName="opacity" values="0;0;0.85;0.85;0;0.65;0;0;0.8;0.8;0;0" keyTimes="0;0.35;0.36;0.39;0.40;0.42;0.43;0.81;0.82;0.85;0.86;1" dur="5s" repeatCount="indefinite" />
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 0;-7 -1;5 1;0 0;-6 0;0 0;0 0;7 1;-5 -1;0 0;0 0" keyTimes="0;0.35;0.36;0.39;0.40;0.42;0.43;0.81;0.82;0.85;0.86;1" dur="5s" repeatCount="indefinite" />
+        </use>
+
+        
+        <use href="#monkeyArtDark" fill="#F43F5E" opacity="0">
+          <animate attributeName="opacity" values="0;0;0.8;0.8;0;0.7;0;0;0.75;0.75;0;0" keyTimes="0;0.35;0.36;0.39;0.40;0.42;0.43;0.81;0.82;0.85;0.86;1" dur="5s" repeatCount="indefinite" />
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 0;7 1;-6 -1;0 0;6 0;0 0;0 0;-7 -1;5 1;0 0;0 0" keyTimes="0;0.35;0.36;0.39;0.40;0.42;0.43;0.81;0.82;0.85;0.86;1" dur="5s" repeatCount="indefinite" />
+        </use>
+
+        
+        <use href="#monkeyArtDark" fill="url(#asciiPortraitDark)">
+          <animate attributeName="opacity" values="1;1;0.72;1;0.85;1;1;0.75;1;1" keyTimes="0;0.35;0.37;0.39;0.42;0.43;0.81;0.83;0.86;1" dur="5s" repeatCount="indefinite" />
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 0;3 0;-3 1;0 0;2 -1;0 0;0 0;-3 0;2 0;0 0;0 0" keyTimes="0;0.35;0.36;0.38;0.40;0.42;0.43;0.81;0.82;0.85;0.86;1" dur="5s" repeatCount="indefinite" />
+        </use>
+
+        
+        <rect x="64" y="246" width="380" height="6" fill="#03060C" opacity="0">
+          <animate attributeName="opacity" values="0;0;0.9;0;0;0.85;0;0" keyTimes="0;0.36;0.37;0.39;0.82;0.83;0.85;1" dur="5s" repeatCount="indefinite" />
+        </rect>
+        <rect x="86" y="250" width="310" height="3" fill="#22D3EE" opacity="0">
+          <animate attributeName="opacity" values="0;0;0.75;0;0;0.7;0;0" keyTimes="0;0.36;0.37;0.39;0.82;0.83;0.85;1" dur="5s" repeatCount="indefinite" />
+          <animate attributeName="x" values="86;130;58;86" dur="5s" repeatCount="indefinite" />
+        </rect>
+        <rect x="112" y="332" width="290" height="4" fill="#F43F5E" opacity="0">
+          <animate attributeName="opacity" values="0;0;0.7;0;0;0.65;0;0" keyTimes="0;0.41;0.42;0.435;0.83;0.84;0.855;1" dur="5s" repeatCount="indefinite" />
+          <animate attributeName="x" values="112;72;152;112" dur="5s" repeatCount="indefinite" />
+        </rect>
+        <rect x="74" y="376" width="340" height="5" fill="#03060C" opacity="0">
+          <animate attributeName="opacity" values="0;0;0.88;0;0" keyTimes="0;0.815;0.825;0.845;1" dur="5s" repeatCount="indefinite" />
+        </rect>
+        <rect x="98" y="378" width="240" height="2.5" fill="#34D399" opacity="0">
+          <animate attributeName="opacity" values="0;0;0.8;0;0" keyTimes="0;0.815;0.825;0.845;1" dur="5s" repeatCount="indefinite" />
+        </rect>
+      </g>
+
+      
+      <rect x="38" y="504" width="468" height="32" rx="6" fill="#0F172A" fill-opacity="0.75" stroke="#1E293B" />
+      <text x="50" y="524" class="mono" font-size="11" fill="#94A3B8">MODE: <tspan fill="#34D399" font-weight="600">NORMAL</tspan>  |  FX: <tspan fill="#F43F5E" font-weight="600">RGB-GLITCH</tspan></text>
+      <text x="494" y="524" text-anchor="end" class="mono" font-size="11" fill="#64748B">Ln 25, Col 46</text>
+
+      <rect x="38" y="544" width="468" height="38" rx="6" fill="#03060C" stroke="#1E293B" />
+      <text x="50" y="567" class="mono" font-size="12" fill="#34D399">prakash@arch<tspan fill="#64748B">:~$</tspan> <tspan fill="#E2E8F0">./render_avatar.sh --glitch</tspan></text>
+      <rect x="352" y="556" width="8" height="14" fill="#34D399">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
+      </rect>
+
+      
+      <rect x="538" y="60" width="620" height="538" rx="12" fill="#060B14" fill-opacity="0.82" stroke="#1E293B" stroke-width="1" />
+
+      
+      <text x="564" y="92" class="mono" font-size="13" fill="#34D399">prakash@arch<tspan fill="#64748B">:~$</tspan> <tspan fill="#F8FAFC" font-weight="600">neofetch --profile</tspan></text>
+
+      
+      <text x="564" y="130" class="mono" font-size="20" font-weight="700" fill="#34D399">prakash<tspan fill="#64748B">@</tspan><tspan fill="#22D3EE">prakash-rj22</tspan></text>
+      <text x="564" y="150" class="mono" font-size="12" fill="#334155">--------------------------------------------------</text>
+
+      
+      <g class="mono" font-size="13">
+        <text x="564" y="178" font-weight="700" fill="#34D399">Role</text>
+        <text x="668" y="178" fill="#475569">:</text>
+        <text x="684" y="178" font-weight="600" fill="#F8FAFC" opacity="1">Freelance Software Developer
+          <animate attributeName="opacity" values="1;1;0;0;0;0;0;0" keyTimes="0;0.22;0.25;0.5;0.75;0.97;0.99;1" dur="12s" repeatCount="indefinite" />
+        </text>
+        <text x="684" y="178" font-weight="600" fill="#F8FAFC" opacity="0">Full-Stack Web Engineer
+          <animate attributeName="opacity" values="0;0;1;1;0;0;0;0" keyTimes="0;0.24;0.26;0.47;0.5;0.75;0.99;1" dur="12s" repeatCount="indefinite" />
+        </text>
+        <text x="684" y="178" font-weight="600" fill="#F8FAFC" opacity="0">Applied ML &amp; Python Developer
+          <animate attributeName="opacity" values="0;0;0;0;1;1;0;0" keyTimes="0;0.49;0.51;0.72;0.75;0.97;0.99;1" dur="12s" repeatCount="indefinite" />
+        </text>
+
+        <text x="564" y="206" font-weight="700" fill="#34D399">Degree</text>
+        <text x="668" y="206" fill="#475569">:</text>
+        <text x="684" y="206" fill="#E2E8F0">First Class BSc (Hons) Computer Science</text>
+
+        <text x="564" y="234" font-weight="700" fill="#34D399">Focus</text>
+        <text x="668" y="234" fill="#475569">:</text>
+        <text x="684" y="234" fill="#E2E8F0">Backend APIs · Full-Stack SaaS · Applied ML</text>
+
+        <text x="564" y="262" font-weight="700" fill="#34D399">Location</text>
+        <text x="668" y="262" fill="#475569">:</text>
+        <text x="684" y="262" fill="#CBD5E1">Sri Lanka (Remote / Global)</text>
+
+        <text x="564" y="290" font-weight="700" fill="#34D399">Off-Screen</text>
+        <text x="668" y="290" fill="#475569">:</text>
+        <text x="684" y="290" fill="#CBD5E1">Electronic Music Producer &amp; DJ</text>
+      </g>
+
+      
+      <g transform="translate(564, 314)">
+        <rect x="0" y="0" width="26" height="14" rx="2" fill="#1E293B" />
+        <rect x="30" y="0" width="26" height="14" rx="2" fill="#EF4444" />
+        <rect x="60" y="0" width="26" height="14" rx="2" fill="#10B981" />
+        <rect x="90" y="0" width="26" height="14" rx="2" fill="#F59E0B" />
+        <rect x="120" y="0" width="26" height="14" rx="2" fill="#3B82F6" />
+        <rect x="150" y="0" width="26" height="14" rx="2" fill="#8B5CF6" />
+        <rect x="180" y="0" width="26" height="14" rx="2" fill="#06B6D4" />
+        <rect x="210" y="0" width="26" height="14" rx="2" fill="#F8FAFC" />
+      </g>
+
+      <line x1="564" y1="348" x2="1132" y2="348" stroke="#1E293B" stroke-width="1" />
+
+      
+      <text x="564" y="376" class="mono" font-size="13" fill="#34D399">prakash@arch<tspan fill="#64748B">:~$</tspan> <tspan fill="#F8FAFC" font-weight="600">tree -L 1 ./builds</tspan></text>
+
+      <g class="mono" font-size="12.5">
+        <a href="https://github.com/prakash-rj22/AURA-cue" target="_blank">
+          <text x="564" y="406" fill="#475569">├── <tspan fill="#67E8F9" font-weight="700">AuraCue</tspan><tspan fill="#94A3B8"> — Real-time DJ recommender &amp; Rekordbox WS</tspan></text>
+          <text x="1132" y="406" text-anchor="end" font-size="11" fill="#34D399">[public ↗]</text>
+        </a>
+
+        <text x="564" y="434" fill="#475569">├── <tspan fill="#A78BFA" font-weight="700">Lanka LightHouse</tspan><tspan fill="#94A3B8"> — Hospitality rate-tracking &amp; BI engine</tspan></text>
+        <text x="1132" y="434" text-anchor="end" font-size="11" fill="#64748B">[private]</text>
+
+        <text x="564" y="462" fill="#475569">└── <tspan fill="#38BDF8" font-weight="700">JayasahanSuper POS</tspan><tspan fill="#94A3B8"> — Offline-resilient retail POS &amp; RBAC</tspan></text>
+        <text x="1132" y="462" text-anchor="end" font-size="11" fill="#64748B">[private]</text>
+      </g>
+
+      <line x1="564" y1="486" x2="1132" y2="486" stroke="#1E293B" stroke-width="1" />
+
+      
+      <g class="mono" font-size="11.5">
+        <a href="https://github.com/prakash-rj22" target="_blank">
+          <rect x="564" y="502" width="182" height="30" rx="6" fill="#0F172A" stroke="#334155" />
+          <text x="655" y="521" text-anchor="middle" fill="#E2E8F0">$ open github</text>
+        </a>
+
+        <a href="https://linkedin.com/in/prakash-raj-b7a684392" target="_blank">
+          <rect x="756" y="502" width="182" height="30" rx="6" fill="#0F172A" stroke="#334155" />
+          <text x="847" y="521" text-anchor="middle" fill="#E2E8F0">$ open linkedin</text>
+        </a>
+
+        <a href="mailto:prakashraj2044@gmail.com" target="_blank">
+          <rect x="948" y="502" width="184" height="30" rx="6" fill="#0F172A" stroke="#334155" />
+          <text x="1040" y="521" text-anchor="middle" fill="#E2E8F0">$ mail prakash</text>
+        </a>
+      </g>
+
+      
+      <rect x="564" y="544" width="568" height="38" rx="6" fill="#03060C" stroke="#1E293B" />
+      <text x="578" y="567" class="mono" font-size="12.5" fill="#34D399">prakash@arch<tspan fill="#64748B">:~$</tspan> <tspan fill="#94A3B8">ready for new builds</tspan></text>
+      <rect x="836" y="556" width="8" height="14" fill="#22D3EE">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" />
       </rect>
     </g>
 
     
-    <rect x="104" y="434" width="276" height="24" rx="12" fill="#7C3AED" fill-opacity="0.18" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1" />
-    <text x="242" y="450" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#DDD6FE">FIRST CLASS BSc (HONS) · CS</text>
-
-    <text x="242" y="482" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#F8FAFC">Full-Stack &amp; Applied ML Engineer</text>
-    <text x="242" y="503" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">Web Platforms · Backend APIs · ML Tools</text>
-
-    
-    <rect x="44" y="522" width="396" height="44" rx="10" fill="#030712" fill-opacity="0.72" stroke="#94A3B8" stroke-opacity="0.16" stroke-width="1" />
-    <text x="62" y="548" class="mono" font-size="12" fill="#34D399">~/prakash-rj22 $</text>
-    <text x="184" y="548" class="mono" font-size="12" fill="#E2E8F0">build --ship</text>
-    <rect x="276" y="537" width="8" height="14" rx="1.5" fill="#22D3EE">
-      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite" />
-    </rect>
-
-    
-    <rect x="480" y="64" width="676" height="522" rx="16" fill="url(#panelGlass)" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1" />
-
-    <text x="508" y="89" class="mono" font-size="11" font-weight="600" letter-spacing="1.8" fill="#22D3EE">SYSTEM.INFO</text>
-    <text x="1128" y="89" text-anchor="end" class="mono" font-size="11" fill="#64748B">prakash@dev:~$ ./profile.sh</text>
-
-    
-    <text x="508" y="131" class="sans" font-size="30" font-weight="800" letter-spacing="-0.5" fill="#F8FAFC">Prakash</text>
-    <rect x="642" y="109" width="132" height="24" rx="12" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1" />
-    <text x="708" y="125" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#67E8F9">@prakash-rj22</text>
-
-    
-    <text x="596" y="164" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#22D3EE">ROLE</text>
-    <text x="608" y="164" class="mono" font-size="11.5" fill="#475569">:</text>
-
-    
-    <g class="mono" font-size="12.5" font-weight="600" fill="#F8FAFC">
-      <text x="622" y="164" opacity="1">Freelance Software Developer
-        <animate attributeName="opacity" values="1;1;0;0;0;0;0;0" keyTimes="0;0.22;0.25;0.5;0.75;0.97;0.99;1" dur="12s" repeatCount="indefinite" />
-      </text>
-      <text x="622" y="164" opacity="0">Full-Stack Web Engineer
-        <animate attributeName="opacity" values="0;0;1;1;0;0;0;0" keyTimes="0;0.24;0.26;0.47;0.5;0.75;0.99;1" dur="12s" repeatCount="indefinite" />
-      </text>
-      <text x="622" y="164" opacity="0">Applied ML &amp; Python Developer
-        <animate attributeName="opacity" values="0;0;0;0;1;1;0;0" keyTimes="0;0.49;0.51;0.72;0.75;0.97;0.99;1" dur="12s" repeatCount="indefinite" />
-      </text>
-    </g>
-
-    <text x="596" y="190" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#22D3EE">DEGREE</text>
-    <text x="608" y="190" class="mono" font-size="11.5" fill="#475569">:</text>
-    <text x="622" y="190" class="mono" font-size="12.5" fill="#E2E8F0">First Class BSc (Hons) Computer Science</text>
-
-    <text x="596" y="216" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#22D3EE">FOCUS</text>
-    <text x="608" y="216" class="mono" font-size="11.5" fill="#475569">:</text>
-    <text x="622" y="216" class="mono" font-size="12.5" fill="#E2E8F0">Full-Stack Web · Backend APIs · Applied ML</text>
-
-    <text x="596" y="242" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#22D3EE">LOCATION</text>
-    <text x="608" y="242" class="mono" font-size="11.5" fill="#475569">:</text>
-    <text x="622" y="242" class="mono" font-size="12.5" fill="#94A3B8">Sri Lanka · Remote / Global</text>
-
-    <line x1="508" y1="262" x2="1128" y2="262" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1" />
-
-    
-    <text x="508" y="282" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#94A3B8">CORE STACK</text>
-
-    
-    <g class="mono" font-size="11.5" fill="#E2E8F0">
-      <rect x="508" y="294" width="116" height="28" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#38BDF8" stroke-opacity="0.28" />
-      <circle cx="522" cy="308" r="3" fill="#38BDF8" />
-      <text x="533" y="312">Python</text>
-
-      <rect x="634" y="294" width="116" height="28" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#F59E0B" stroke-opacity="0.28" />
-      <circle cx="648" cy="308" r="3" fill="#F59E0B" />
-      <text x="659" y="312">Java</text>
-
-      <rect x="760" y="294" width="116" height="28" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#10B981" stroke-opacity="0.28" />
-      <circle cx="774" cy="308" r="3" fill="#10B981" />
-      <text x="785" y="312">Spring Boot</text>
-
-      <rect x="886" y="294" width="116" height="28" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#22D3EE" stroke-opacity="0.28" />
-      <circle cx="900" cy="308" r="3" fill="#22D3EE" />
-      <text x="911" y="312">React</text>
-
-      <rect x="1012" y="294" width="116" height="28" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#A78BFA" stroke-opacity="0.28" />
-      <circle cx="1026" cy="308" r="3" fill="#A78BFA" />
-      <text x="1037" y="312">Next.js</text>
-    </g>
-
-    
-    <g class="mono" font-size="11.5" fill="#E2E8F0">
-      <rect x="508" y="330" width="116" height="28" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#60A5FA" stroke-opacity="0.28" />
-      <circle cx="522" cy="344" r="3" fill="#60A5FA" />
-      <text x="533" y="348">PostgreSQL</text>
-
-      <rect x="634" y="330" width="116" height="28" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#FBBF24" stroke-opacity="0.28" />
-      <circle cx="648" cy="344" r="3" fill="#FBBF24" />
-      <text x="659" y="348">Firebase</text>
-
-      <rect x="760" y="330" width="116" height="28" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#FB923C" stroke-opacity="0.28" />
-      <circle cx="774" cy="344" r="3" fill="#FB923C" />
-      <text x="785" y="348">scikit-learn</text>
-
-      <rect x="886" y="330" width="116" height="28" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#38BDF8" stroke-opacity="0.28" />
-      <circle cx="900" cy="344" r="3" fill="#38BDF8" />
-      <text x="911" y="348">Docker</text>
-
-      <rect x="1012" y="330" width="116" height="28" rx="7" fill="#1E293B" fill-opacity="0.7" stroke="#34D399" stroke-opacity="0.28" />
-      <circle cx="1026" cy="344" r="3" fill="#34D399" />
-      <text x="1037" y="348">Playwright</text>
-    </g>
-
-    <line x1="508" y1="374" x2="1128" y2="374" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1" />
-
-    
-    <text x="508" y="394" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#94A3B8">SELECTED PROJECTS</text>
-
-    <g class="mono">
-      <rect x="508" y="404" width="620" height="30" rx="8" fill="#030712" fill-opacity="0.52" stroke="#94A3B8" stroke-opacity="0.14" />
-      <text x="522" y="423" font-size="12" font-weight="700" fill="#67E8F9">AuraCue</text>
-      <text x="676" y="423" font-size="11.5" fill="#CBD5E1">Live DJ track recommender &amp; Rekordbox WS</text>
-      <text x="1114" y="423" text-anchor="end" font-size="10.5" fill="#64748B">Python · ML</text>
-
-      <rect x="508" y="440" width="620" height="30" rx="8" fill="#030712" fill-opacity="0.52" stroke="#94A3B8" stroke-opacity="0.14" />
-      <text x="522" y="459" font-size="12" font-weight="700" fill="#A78BFA">Lanka LightHouse</text>
-      <text x="676" y="459" font-size="11.5" fill="#CBD5E1">Hospitality rate-tracking &amp; BI platform</text>
-      <text x="1114" y="459" text-anchor="end" font-size="10.5" fill="#64748B">Spring · Next.js</text>
-
-      <rect x="508" y="476" width="620" height="30" rx="8" fill="#030712" fill-opacity="0.52" stroke="#94A3B8" stroke-opacity="0.14" />
-      <text x="522" y="495" font-size="12" font-weight="700" fill="#34D399">JayasahanSuper POS</text>
-      <text x="676" y="495" font-size="11.5" fill="#CBD5E1">Offline-resilient retail POS with RBAC</text>
-      <text x="1114" y="495" text-anchor="end" font-size="10.5" fill="#64748B">React · Firebase</text>
-    </g>
-
-    <line x1="508" y1="520" x2="1128" y2="520" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1" />
-
-    
-    <g class="mono" font-size="11">
-      <a href="https://github.com/prakash-rj22" target="_blank">
-        <rect x="508" y="534" width="200" height="32" rx="8" fill="#1E293B" fill-opacity="0.65" stroke="#94A3B8" stroke-opacity="0.22" />
-        <text x="608" y="554" text-anchor="middle" fill="#E2E8F0">github.com/prakash-rj22</text>
-      </a>
-
-      <a href="https://linkedin.com/in/prakash-raj-b7a684392" target="_blank">
-        <rect x="718" y="534" width="200" height="32" rx="8" fill="#1E293B" fill-opacity="0.65" stroke="#94A3B8" stroke-opacity="0.22" />
-        <text x="818" y="554" text-anchor="middle" fill="#E2E8F0">in/prakash-raj-b7a684392</text>
-      </a>
-
-      <a href="mailto:prakashraj2044@gmail.com" target="_blank">
-        <rect x="928" y="534" width="200" height="32" rx="8" fill="#1E293B" fill-opacity="0.65" stroke="#94A3B8" stroke-opacity="0.22" />
-        <text x="1028" y="554" text-anchor="middle" fill="#E2E8F0">prakashraj2044@gmail.com</text>
-      </a>
-    </g>
-
-    
-    <rect x="1" y="1" width="1178" height="608" rx="22" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" />
+    <rect x="1" y="1" width="1178" height="618" rx="16" fill="none" stroke="url(#termBorderDark)" stroke-width="1.5" />
   </g>
 </svg>
